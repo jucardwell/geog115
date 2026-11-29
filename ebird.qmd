@@ -1,0 +1,31 @@
+---
+title: "Crowdsourced Contribution (eBird)"
+---
+
+## Overview
+
+In this assignment, you\'ll contribute to [[eBird]{.underline}](https://ebird.org/about), one of the largest crowdsourced scientific datasets in the world, used by researchers, conservationists, and land managers to track bird populations and distributions globally.
+
+## Instructions
+
+1.  **Set up your account.** Follow the steps in [[Getting Started with eBird]{.underline}](https://support.ebird.org/en/support/solutions/articles/48001158707) to create an account and set up the eBird mobile app.
+
+2.  **Download Merlin Bird ID.** Install the [[Merlin Bird ID app]{.underline}](https://merlin.allaboutbirds.org/). You\'ll use this app to help identify birds you see or hear during your session.
+
+3.  **Go birding.** Choose a location (your backyard, a park, campus, etc.) and record a birding session of **at least 30 minutes** using eBird\'s checklist feature. Use Merlin to help confirm species IDs as you go, and enter each species you identify into your checklist along with the count of individuals observed.
+
+4.  **Submit up your checklist.** When you\'re done, submit the checklist in the eBird app, then take a screenshot showing:
+
+-   Date, time, and duration of the checklist
+
+-   Location
+
+-   Full list of species and counts
+
+Submit your screenshot to the Canvas assignment
+
+## Rubric (5 points)
+
+**Duration (2 points).** Checklist reflects a continuous birding session of at least 30 minutes and Merlin Bird ID was used to support species identification.
+
+**Checklist Completeness (3 points).** Checklist includes accurate location, date/time, and protocol information. Screenshot clearly shows the completed, submitted checklist.

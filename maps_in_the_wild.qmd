@@ -1,0 +1,31 @@
+---
+title: "Maps in the Wild"
+---
+
+## Overview
+
+In this assignment, you will observe and reflect on the maps you encounter in your everyday life. The goal is to notice why you use the maps you do, and which design choices make them easier or harder to use.
+
+## Instructions
+
+### Identify Maps
+
+Over the course of about a week, identify three maps that you used or encountered in your everyday life. Capture each map (screenshot or photo) **at the time you used it**. Do not repeat the type of map twice. Maps may include:
+
+-   Navigational maps
+
+-   Weather maps
+
+-   Campus, venue, or event maps
+
+-   Political or administrative maps
+
+### Written Reflection
+
+For each map, write approximately 150 words explaining why you used the map and evaluating how effectively it served your intended purpose. Focus on the map\'s design choices, such as the information it includes or omits, the use of symbols, colors, labels, scale, and overall layout. Discuss how these design elements made it easier or harder to use the map for your purpose.
+
+## Rubric (9 points total)
+
+**Map Selection (3 points).** Student captures three maps of different types.
+
+**Reflection (6 points).** Reflection states the map\'s purpose, points to specific features that make it effective or ineffective, and explains why

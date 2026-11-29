@@ -1,0 +1,7 @@
+/.quarto/
+/_site/
+/_generated/
+/assets/course.js
+__pycache__/
+
+**/*.quarto_ipynb

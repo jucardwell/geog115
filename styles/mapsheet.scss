@@ -1,0 +1,269 @@
+/*-- scss:defaults --*/
+$font-family-sans-serif: Calibri, Carlito, "Segoe UI", sans-serif;
+$font-family-monospace: Menlo, Consolas, "Liberation Mono", monospace;
+$headings-font-family: $font-family-sans-serif;
+$font-size-base: 1.0625rem;
+$line-height-base: 1.6;
+$body-bg: #FFFFFF;
+$body-color: #1A1A1A;
+$link-color: #2F6EA5;
+$link-hover-color: #1A1A1A;
+$headings-font-weight: 700;
+$border-radius: 0;
+$border-radius-sm: 0;
+$border-radius-lg: 0;
+$enable-shadows: false;
+$code-color: #1A1A1A;
+$code-block-bg: #F7F6F2;
+$toc-color: #1A1A1A;
+
+/*-- scss:rules --*/
+$ink: #1A1A1A;
+$brown: #9C5B2E;
+$water: #2F6EA5;
+$red: #C8352B;
+$green: #3E7B2E;
+$muted: #555049;
+$rule: #D9D6CF;
+$tint: #F4EFE6;
+$hatch: repeating-linear-gradient(135deg, #FFFFFF 0 7px, #F1EEE8 7px 8px);
+
+html { background: #FFFFFF; }
+
+// The map-sheet frame: a heavy neatline with a thin inner line 4px inside it.
+body {
+  max-width: 1200px;
+  margin: 20px auto;
+  border: 3px solid $ink;
+  outline: 1px solid $ink;
+  outline-offset: -8px;
+  padding: 8px;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 700px) {
+  body { margin: 8px; }
+}
+
+a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
+
+// Keyboard focus is always visible.
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible,
+summary:focus-visible, [tabindex]:focus-visible, .nav-link:focus-visible {
+  outline: 3px solid $ink; outline-offset: 2px; box-shadow: 0 0 0 2px #FFFFFF;
+}
+.skip-link {
+  position: absolute; left: 16px; top: -60px; z-index: 2000; background: #FFFFFF; color: $ink;
+  border: 2px solid $ink; padding: 8px 14px; font-weight: 700;
+  &:focus { top: 16px; }
+}
+
+.muted { color: $muted; }
+.tba { background: #FFF176; color: #000; padding: 0 3px; }
+
+// Course nav row
+.course-nav {
+  display: flex; flex-wrap: wrap; gap: 0 28px;
+  padding: 4px 32px; border-bottom: 1px solid $ink;
+  a { font-weight: 700; font-size: 15px; color: $ink; text-decoration: none; padding: 10px 0; }
+  a:hover { color: $brown; }
+  a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+}
+
+.course-foot {
+  display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
+  padding: 10px 24px; border-top: 1px solid $ink; font-size: 12px; color: $muted;
+}
+
+#quarto-content { padding-top: 24px; }
+#title-block-header { border-bottom: 2px solid $ink; padding-bottom: 14px; margin-bottom: 24px; }
+#title-block-header.has-contours {
+  position: relative; overflow: hidden; border: 1px solid $ink; padding: 44px 22px 22px;
+  .contours { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.75; }
+  .quarto-title, h1.title { position: relative; }
+  h1.title { display: inline-block; background: #FFFFFF; padding: 4px 14px; margin: 0; border: 1px solid $ink; }
+}
+h1.title { font-size: 2.6rem; line-height: 1.05; max-width: 100%; overflow-wrap: break-word; }
+@media (max-width: 480px) { h1.title { font-size: 1.9rem; } }
+.table-scroll { max-width: 100%; overflow-x: auto; margin-bottom: 1rem; }
+.table-scroll > table { margin-bottom: 0; }
+.quarto-title-meta-heading { display: none; }
+h2 { font-size: 1.6rem; margin-top: 2rem; border-bottom: 0; }
+h3, h2.h3 { font-size: 1.3rem; }
+
+// Left sidebar (table of contents and the boxes site.js adds above and below it)
+#TOC, .sidebar nav[role="doc-toc"] {
+  font-size: 14px;
+  #toc-title, .toc-title { display: none; }
+  > ul { border: 1px solid $ink; padding: 0; margin: 0; background: #FFFFFF; }
+  ul { list-style: none; padding-left: 0; }
+  ul ul { display: none; }
+  li { margin: 0; }
+  li + li { border-top: 1px solid $ink; }
+  .nav-link { display: block; color: $ink; padding: 7px 10px; border-left: 0; line-height: 1.3; margin: 0; }
+  .nav-link:hover { background: $tint; }
+  // Same weight as the other items so the list never rewraps or jumps as the highlight moves.
+  .nav-link.active, .nav-link.active:hover { background: $ink; color: #FFFFFF !important; font-weight: 400; }
+}
+// Quarto pins the sidebar at the very top with a full-height box, which made the list
+// slide up off the screen near the end of long pages. Keep it short and inset instead.
+#quarto-sidebar.sidebar { top: 16px !important; height: auto !important; max-height: calc(100vh - 32px) !important; align-self: start; }
+.side-block { font-size: 15px; line-height: 1.45; margin-bottom: 22px; display: flex; flex-direction: column; gap: 4px; }
+.side-block .side-title { font-weight: 700; }
+
+.adjoining {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 1px 0 0 1px; margin-top: 4px;
+  a, span {
+    border: 1px solid $ink; margin: -1px 0 0 -1px; min-height: 52px; padding: 5px;
+    display: flex; align-items: center; justify-content: center; text-align: center;
+    font-size: 12px; line-height: 1.2; color: $ink; text-decoration: none; hyphens: auto;
+  }
+  a:hover { background: $tint; }
+  .here { background: $ink; color: #FFFFFF; font-weight: 700; }
+}
+
+
+.sheet-pager {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border: 1px solid $ink; margin-top: 40px;
+  a { padding: 14px 18px; color: $ink; text-decoration: none; display: flex; flex-direction: column; gap: 2px; }
+  a + a { border-left: 1px solid $ink; text-align: right; }
+  a:hover { background: $tint; }
+  small { color: $muted; font-size: 13px; }
+  b { font-size: 16px; }
+}
+
+// Code: monospace, ruled on the left in water blue
+div.sourceCode, pre.sourceCode { border: 0; border-left: 3px solid $water; background: $code-block-bg; }
+code { font-family: $font-family-monospace; }
+
+// ---- Course page --------------------------------------------------------
+.course-page #title-block-header { display: none; }
+.course-page #quarto-content { padding-top: 0; }
+.course-page main > section.level1, .course-page main > section.level2 { padding: 36px 0; border-bottom: 1px solid $ink; }
+.course-page main h2 { font-size: 2rem; margin: 0 0 18px; }
+
+.this-week {
+  position: relative; overflow: hidden; padding: 36px 32px; margin: 0 -1.5rem;
+  border-bottom: 1px solid $ink; display: flex; flex-wrap: wrap; gap: 28px;
+  .contours { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .week-head { position: relative; flex: 1 1 220px; max-width: 280px; display: flex; flex-direction: column; gap: 8px; }
+  .week-head { align-items: flex-start; }
+  .week-head h1, .week-head h2 { font-size: 2rem; margin: 0; background: #FFFFFF; border: 1px solid $ink; padding: 4px 14px; }
+  .week-label { background: #FFFFFF; border: 1px solid $ink; padding: 3px 12px; font-weight: 700; }
+  .week-days {
+    position: relative; flex: 999 1 540px; min-width: 0; background: #FFFFFF;
+    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid $ink;
+  }
+  .day { padding: 16px; display: flex; flex-direction: column; gap: 6px; min-height: 150px; }
+  .day + .day { border-left: 1px solid $ink; }
+  .day.off { background: $hatch; }
+  .day-date { font-weight: 700; font-size: 15px; }
+  .day.case .day-date { color: $red; }
+  .day-topic { font-weight: 700; }
+  .day-sub { font-size: 15px; color: $muted; }
+  .day-links { display: flex; flex-direction: column; gap: 4px; font-size: 15px; margin-top: 4px; }
+  .day-due { font-size: 15px; font-weight: 700; margin-top: auto; padding-top: 8px; }
+  .week-list {
+    position: relative; flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 16px; align-items: flex-start;
+  }
+  .wl-group { flex: 1 1 300px; padding: 16px 18px; background: #FFFFFF; border: 1px solid $ink; }
+  .wl-group h2, .wl-group h3 { font-size: 1.1rem; margin: 0 0 10px; }
+  .wl-group ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .wl-group li { display: grid; grid-template-columns: 140px 1fr; gap: 10px; margin: 0; font-size: 15px; line-height: 1.4; }
+  .wl-when { color: $muted; }
+  .wl-what { display: flex; flex-direction: column; gap: 2px; }
+}
+@media (max-width: 760px) {
+  .this-week .week-days { grid-template-columns: 1fr; }
+  .this-week .day + .day { border-left: 0; border-top: 1px solid $ink; }
+}
+
+.legend-row, .legend-row p { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 14px; margin-bottom: 14px; }
+
+.schedule-scroll { overflow-x: auto; }
+table.schedule {
+  width: 100%; min-width: 760px; border-collapse: collapse; font-size: 14.5px; line-height: 1.4; table-layout: fixed;
+  th:nth-child(1) { width: 104px; } th:nth-child(2) { width: 58px; }
+  th:nth-child(3) { width: 40%; } th:nth-child(4) { width: 24%; }
+  th { text-align: left; font-size: 13px; font-weight: 700; border-bottom: 2px solid $ink; padding: 6px 8px; }
+  td { padding: 8px; border-bottom: 1px solid $rule; vertical-align: baseline; }
+  td.sym { width: 26px; text-align: center; font-size: 13px; }
+  td.concept { color: $brown; font-size: 13px; white-space: nowrap; }
+  td:nth-child(1) { white-space: nowrap; }
+  tr.unit td { border-bottom: 2px solid $ink; padding-top: 24px; font-weight: 700; font-size: 17px; }
+  .unit-no { color: $brown; font-size: 13px; margin-right: 10px; }
+  tr.k-off { background: $hatch; color: $muted; }
+  tr.k-case { background: #FBEDEA; }
+  tr.k-workshop .sym { color: $water; }
+  tr.k-prep .sym, tr.k-case .sym { color: $red; }
+  tr.k-new .sym { color: $green; }
+  tr.today td { box-shadow: inset 0 -2px 0 $brown; }
+}
+.s-ws { color: $water; } .s-prep, .s-cs { color: $red; } .s-new { color: $green; }
+
+.sheet-index {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  border-top: 1px solid $ink; border-left: 1px solid $ink;
+}
+.sheet {
+  border-right: 1px solid $ink; border-bottom: 1px solid $ink; padding: 14px 16px; min-height: 88px;
+  display: flex; flex-direction: column; gap: 6px; color: $ink; text-decoration: none;
+  &:hover { background: $tint; }
+  &.soon { background: #EEF4E8; }
+}
+.sheet-code { color: $brown; font-size: 13px; }
+.sheet-title { font-weight: 700; line-height: 1.25; }
+
+table.plain-list {
+  width: 100%; border-collapse: collapse; border-top: 2px solid $ink;
+  td { padding: 10px 8px; border-bottom: 1px solid $rule; vertical-align: baseline; }
+  td.num { width: 40px; color: $brown; font-weight: 700; }
+}
+
+// ---- How this course works ---------------------------------------------
+.facts dl { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 8px 20px; }
+@media (max-width: 480px) { .facts dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .facts dd { margin-bottom: 8px; } }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; }
+.grade-table, .scale-table { width: 100%; border-collapse: collapse; }
+.grade-table { border-top: 2px solid $ink; }
+.grade-table td { padding: 10px 6px; border-bottom: 1px solid $rule; vertical-align: baseline; }
+.grade-table td:last-child { text-align: right; font-weight: 700; font-size: 20px; width: 70px; }
+.scale-table td { border: 1px solid $ink; padding: 6px 10px; }
+.expect { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); border-top: 1px solid $ink; border-left: 1px solid $ink; }
+.expect > div { border-right: 1px solid $ink; border-bottom: 1px solid $ink; padding: 14px 18px; }
+.expect h3 { font-size: 1.05rem; margin: 0 0 6px; }
+
+// Quarto chrome we don't use
+.quarto-title-banner { display: none; }
+.callout { border-radius: 0; }
+#title-block-header:not(:has(h1)) { display: none; }
+.course-page main.content { margin-top: 0; padding-top: 0; } .course-page .this-week { margin-top: -1rem; }
+
+.front-links p { display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 18px; font-weight: 700; padding: 28px 0 8px; margin: 0; }
+
+// Tight lists everywhere: pandoc wraps loose list items in <p>, which adds a full paragraph gap.
+main li > p { margin: 0; }
+main li { margin: 2px 0; line-height: 1.5; }
+main li > ul, main li > ol { margin: 2px 0 4px; }
+main ul, main ol { margin-bottom: 0.9rem; }
+
+// Extra links under a schedule cell (slides, study guide, tutorial), one per line.
+.row-links { display: block; }
+.row-links a { display: block; }
+
+
+// ---- GEOG 115 additions -------------------------------------------------
+// In-class activity and final project days get a light paper tint.
+table.schedule tr.k-activity, table.schedule tr.k-project { background: $tint; }
+table.schedule tr.k-final td { font-weight: 400; }
+.this-week .day.activity { background: $tint; }
+table.episodes {
+  table-layout: fixed;
+  td { vertical-align: middle; }
+  td.num { width: 44px; }
+  td:last-child { width: 140px; white-space: nowrap; }
+  audio { display: block; width: 100%; max-width: 420px; height: 34px; margin-top: 6px; }
+  tr:target td { background: $tint; }
+}
+main img { max-width: 100%; height: auto; border: 1px solid $rule; }
+main table:not(.schedule):not(.plain-list):not(.grade-table):not(.scale-table) { font-size: 15px; }

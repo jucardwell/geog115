@@ -1,0 +1,45 @@
+---
+title: "Spatial Analysis Policy Proposal"
+---
+
+## Overview
+
+In this in-class assignment you will use ArcGIS Online to analyze a question about Chapel Hill and turn your results into a policy proposal for the Town. Work in pairs (**no groups of 3 allowed**) and choose one of the four options below. At the end of class, we will do a gallery walk of everyone\'s proposals.
+
+## Instructions
+
+-   Open the starter map for your option and click Save As to make your own copy. Put your names in the map title.
+
+-   Save your map and share it with UNC Chapel Hill.
+
+-   Each option will ask you to add one additional dataset from ArcGIS online. To do this, click Layers \> Add \> Switch from "My Content" to "ArcGIS Online"
+
+## Options
+
+### Option 1: Fire Coverage
+
+**Policy question:** Is Chapel Hill\'s residential fire coverage adequate? If the Town builds a new fire station, where should it go?
+
+**Also:** Not every poorly covered area is residential. Add one more dataset that shows where people actually live in those areas. Your proposed station must go on land the Town already owns, so choose a specific Town-owned property and explain why it is a good option. [**[Starter map]{.underline}**](https://unc.maps.arcgis.com/home/item.html?id=ec4c595cbe354ba8b887225865960791#overview)
+
+### Option 2: Recreation and Affordable Housing
+
+**Policy question:** Which Town gyms, pools, and community centers can residents of subsidized housing walk to, and where should the Town add recreation programs or a new facility?
+
+**Also:** Repeat your analysis for only the units reserved for seniors or people with disabilities, and compare the two results. Then add the Bus Stop Inventory dataset and decide whether transit could reach the residents that can't reach by walking. [**[Starter map]{.underline}**](https://unc.maps.arcgis.com/home/item.html?id=8f7b4628c3de4e67b2e4513a84dfa395#overview)
+
+### Option 3: Sidewalks
+
+**Policy question:** Which Chapel Hill areas have the least sidewalk, and where should the Town build sidewalks next? *Hint: Use the hexagon bins in the Summarize Within tool.*
+
+**Also:** Focus on connecting existing sidewalks rather than building isolated new ones. Add the Town's bike and pedestrian crash data and use it as evidence for which gaps are most dangerous. Identify the specific roads where you would build and explain why. [**[Starter map]{.underline}**](https://unc.maps.arcgis.com/home/item.html?id=5af45a6f255e4469ad5c9fd0fb104d69#overview)
+
+### Option 4: Traffic Safety
+
+**Policy question:** Chapel Hill has a Vision Zero goal of eliminating traffic deaths and serious injuries. Where are people walking and biking getting hurt, and what should the Town fix first?
+
+**Also:** Focus on crashes with serious or fatal injuries. Add the Town's sidewalk or bike facility data and check whether serious crashes happen where sidewalks or bike lanes are missing. Identify several specific intersections or roads, and propose a change for each. [**[Starter map]{.underline}**](https://unc.maps.arcgis.com/home/item.html?id=8a76f8c990e7428ab267faf89cb537c2#overview)
+
+## Gallery Walk Slides and Submission
+
+Make 1 to 2 slides with your policy question, a screenshot of your map, your key findings, and your policy proposal. Each group submits the link to your shared map and your slides.

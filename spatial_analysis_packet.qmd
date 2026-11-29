@@ -1,0 +1,74 @@
+---
+title: "Spatial Analysis Packet"
+---
+
+## Part 1: Buffer
+
+**Question:** Which parts of campus are within a 5-minute walk (1,320 feet) of a library?
+
+1.  Slide this page into the sheet protector. Draw on the protector with the marker.
+
+2.  1 inch on this map equals 660 feet, so 1,320 feet is 2 inches. Use your ruler to mark 2 inches out from the edge of each library (orange building), all the way around. Connect the marks into a zone and shade it lightly. Split up the libraries among your group.
+
+3.  **Do not wipe the protector when you finish.** You will use this zone in Part 2.
+
+![Map of central and south campus showing building footprints, streets, and paths in light gray, with 6 libraries shown as orange buildings. Four libraries are clustered near the center of campus, one is at the upper left, and one, the Health Science Library, is near the bottom left. Includes a scale bar showing 0, 660, and 1,320 feet and a north arrow.](images/spatial_analysis_packet/media/image3.png)
+
+**1a.** Which part of the map is farthest from any library?
+
+**1b.** Libraries are polygons. Is the zone you drew a point, a line, or a polygon?
+
+## Part 2: Overlay
+
+**Question:** Which green spaces are within a 5-minute walk (1,320 feet) of a library? These are your best outdoor study spots.
+
+1.  Take the Part 1 page out of the sheet protector, leaving your drawing on the protector. Slide this page in and line up the edges of the map frame.
+
+2.  Your zone now sits on top of a new layer: green spaces, numbered on the map.
+
+![Map with the same frame and scale as the Part 1 map, showing streets and paths in light gray and 11 named green spaces in blue, each labeled with a number from 1 to 11. The large quads, McCorkle Place, Coker Arboretum, and Polk Place, are in the upper center, the cemetery and intramural fields are on the right, and smaller lawns and the practice fields are spread through the rest of the map. Includes a scale bar and north arrow.](images/spatial_analysis_packet/media/image2.png)
+
+**Green spaces:** 1 Morehead Front Grass, 2 Coker Arboretum, 3 McCorkle Place, 4 Grass Sitting Area, 5 Old Chapel Hill Cemetery, 6 Memorial Grove, 7 Polk Place, 8 Michael Hooker Intramural Fields, 9 Bell Tower Lawn, 10 Bill Koman Practice Complex, 11 Parker Community Park.
+
+**2a.** List the numbers of the green spaces inside or touching your zone. Which one would you pick to study in?
+
+**2b.** In ArcGIS Online, an overlay creates a new layer. What would this new layer contain?
+
+## Part 3: Network Distance
+
+**Question:** You just finished lunch at Chase Dining Hall (the star). Which buildings can you reach within a 5-minute walk (1,320 feet)?
+
+1.  Wipe the protector clean and slide this page in. 1 inch on this map equals 440 feet, so 1,320 feet is 3 inches. Dark lines are paths, sidewalks, and streets.
+
+2.  Straight line: measure from the star to the nearest edge of each purple building.
+
+3.  Along the paths: draw the shortest route you can find to each building, staying on the lines. Measure it in short straight pieces and add them up.
+
+![Map of the area around Kenan Stadium, with Chase Dining Hall marked by an orange star at the lower right. Dark lines show paths, sidewalks, and streets, and buildings are light gray. The stadium sits in the middle, between the star and most destinations. Four destination buildings are purple and labeled: A, the Student Recreation Center, and B, Carmichael Auditorium, to the north; C, the Taylor Student Health Center, to the west; and D, the Stone Center, to the northwest. Includes a scale bar showing 0 to 1,320 feet and a north arrow.](images/spatial_analysis_packet/media/image1.png)
+
+| **Building**                    | **Straight line (ft)** | **Along paths (ft)** | **Within 1,320 ft?** |
+|----------------------------|---------------|---------------|---------------|
+| A: Student Recreation Center    |                        |                      |                      |
+| B: Carmichael Auditorium        |                        |                      |                      |
+| C: Taylor Student Health Center |                        |                      |                      |
+| D: Stone Center                 |                        |                      |                      |
+
+**3a.** Which building had the biggest difference between the two distances? What got in the way?
+
+## Part 4: Summarize Within
+
+**Question:** How many street lamps are in each zone?
+
+1.  Wipe the protector clean and slide this page in. Purple dots are street lamps mapped in OpenStreetMap.
+
+2.  Count the lamps in each zone, crossing each one off as you count. If a lamp sits on a zone line, pick one zone and stay consistent.
+
+![Map of campus south of Davis Library, with buildings in light gray and streets and paths as thin lines. A grid of six square zones, each about 650 feet across, is outlined in blue and labeled A, B, and C across the top row and D, E, and F across the bottom row. Street lamps are purple dots inside the zones. They cluster along the main road in zones A and B, including a long line of lamps in zone B, and are sparse in the bottom row. Includes a scale bar and north arrow.](images/spatial_analysis_packet/media/image4.png)
+
+| **Zone**     | **A** | **B** | **C** | **D** | **E** | **F** |
+|--------------|-------|-------|-------|-------|-------|-------|
+| Street lamps |       |       |       |       |       |       |
+
+**4a.** Ignore the zone lines and shade where lamps are most crowded. Does that area fit neatly inside one zone? (This is the idea behind Calculate Density.)
+
+**4b.** These lamps come from OpenStreetMap. What could be missing from this count?

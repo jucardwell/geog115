@@ -1,0 +1,63 @@
+---
+title: "Getting Started with ArcGIS Online"
+---
+
+## Overview
+
+In this assignment you will gain familiarity with ArcGIS Online, which is a cloud-based mapping and analysis platform that lets you create interactive maps, store and manage spatial data, and share geographic information across teams or the public. This assignment is designed to prepare you for using ArcGIS online in an in-class workshop.
+
+## Instructions
+
+### Part 1: Getting Started
+
+You\'ll need access to ArcGIS Online, which comes with our school account. To access the site, do the following steps:
+
+-   In a web browser, go to [[https://www.arcgis.com/index.html]{.underline}](https://www.arcgis.com/index.html) ArcGIS Online, and click **Sign In**.
+
+-   Under \"Your ArcGIS organization\'s URL, type in \"unc.\", and click Continue. This will let you login with your UNC login and password. Click Remember this URL.![](images/arcgis_online/media/image1.png)
+
+-   On the next screen, click \"UNC Chapel Hill SSO\", and, if necessary, login with your UNC login and username.
+
+-   In this assignment, you\'ll begin work through the ArcGIS Online tutorial at [[https://learn.arcgis.com/en/projects/get-started-with-map-viewer/arcgis-online/]{.underline}](https://learn.arcgis.com/en/projects/get-started-with-map-viewer/arcgis-online/). This assignment will have you create a map and interpret the data from shared data on ArcGIS Online. Work through the page.
+
+&nbsp;
+
+-   When you\'ve finished the map and assignment, be sure to click \"Share\" and share with your organization, UNC.
+
+-   Include the link to your map in your submission.
+
+### Part 2: Spatial Analysis
+
+-   Choose two of the following challenge problems and work through the instructions. Each is designed to be between 1 and 2 hours of work.
+
+&nbsp;
+
+-   Evaluating Equitable Access to Drinking Fountains: [[https://learn.arcgis.com/en/projects/evaluate-equitable-drinking-fountain-distribution/]{.underline}](https://learn.arcgis.com/en/projects/evaluate-equitable-drinking-fountain-distribution/)
+
+-   Analyzing Volcano Shelter Access: [[https://learn.arcgis.com/en/projects/analyze-volcano-shelter-access-in-hawaii/]{.underline}](https://learn.arcgis.com/en/projects/analyze-volcano-shelter-access-in-hawaii/)
+
+-   Summarize cycling routes within townships [[https://learn.arcgis.com/en/projects/summarize-cycling-routes-within-townships/]{.underline}](https://learn.arcgis.com/en/projects/summarize-cycling-routes-within-townships/)
+
+&nbsp;
+
+-   When you\'ve finished the map(s) and assignment, be sure to click \"Share\" and share with your organization, UNC.
+
+-   Include the link to your map in your submission.
+
+You can get a short-link for your map on the Content page. Exit the map view, and go to the Content tab under ArcGIS Online, and under Details / Share you can find a link sharing button.
+
+![](images/arcgis_online/media/image2.png)
+
+NOTE: Put your name on your map! **\*\* Include the link to your map in your submission.**
+
+## Submission Instructions
+
+Submit **ONLY** your three map links
+
+## Rubric (9 points)
+
+**Getting Started (3 points).** Map is completed following the tutorial, with all required layers/data included (2). Map is shared with the organization, correctly named, and link is submitted (1).
+
+**Analysis #1 (3 points).** Map correctly completes the steps and analysis outlined in the chosen challenge (2). Map is shared with the organization, correctly named, and link is submitted (1).
+
+**Analysis #2 (3 points).** Map correctly completes the steps and analysis outlined in the chosen challenge (2). Map is shared with the organization, correctly named, and link is submitted (1).

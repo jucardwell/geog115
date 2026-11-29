@@ -1,0 +1,8 @@
+---
+title: "In-Class Activities"
+toc: false
+---
+
+In-class activities are day-long workshops completed in groups. Instructions for the longer activities are below; others are handed out in class.
+
+{{< include _generated/activities.md >}}

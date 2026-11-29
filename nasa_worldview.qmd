@@ -1,0 +1,125 @@
+---
+title: "Introduction to NASA Worldview"
+---
+
+## Overview
+
+In this assignment you will gain familiarity with NASA Worldview, which is a browser-based tool for visualizing different satellite imagery products. This assignment is designed to prepare you for using NASA Worldview in an in-class workshop.
+
+## Instructions
+
+### Assignment Setup
+
+In a word document answer the questions in the sections below. Questions are [highlighted in yellow.]{.mark} There are 18 total questions and each is worth .5 points.
+
+### Familiarize yourself with Earthview
+
+-   In a browser, open [[https://worldview.earthdata.nasa.gov.]{.underline}](https://worldview.earthdata.nasa.gov/) (Chrome seems to work pretty well if your browser doesn\'t).
+
+-   Take the brief tour -- it explains how to change data on the website. If the link to the tour isn\'t available on the website, [[try this link]{.underline}](https://worldview.earthdata.nasa.gov/?v=-114.68931499426537,-63.578424100297134,122.95610631296833,68.07713930391034&tr=worldview_intro&t=2024-09-08-T17%3A53%3A49Z)
+
+### Part 1: Hurricane Florence
+
+In this section, you\'ll examine imagery from satellites and learn how to read the data. You\'ll look at the example of Hurricane Florence from September 2018.
+
+-   On the Worldview website, under the Welcome to Worldview stories, find Hurricane Florence (September 2018), and click it. If you can\'t find it or don\'t see the window, you can try this link: [[https://worldview.earthdata.nasa.gov/?l=Reference_Labels_15m,Reference_Features_15m,Coastlines_15m(hidden),IMERG_Precipitation_Rate,VIIRS_SNPP_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=false&tr=hurricane_florence_september_2018&t=2018-09-12-T00%3A00%3A00Z]{.underline}](https://worldview.earthdata.nasa.gov/?l=Reference_Labels_15m,Reference_Features_15m,Coastlines_15m(hidden),IMERG_Precipitation_Rate,VIIRS_SNPP_CorrectedReflectance_TrueColor(hidden),MODIS_Aqua_CorrectedReflectance_TrueColor(hidden),MODIS_Terra_CorrectedReflectance_TrueColor&lg=false&tr=hurricane_florence_september_2018&t=2018-09-12-T00%3A00%3A00Z)
+
+In the first image, dated September 12, 2018, the data comes from the IMERG satellite, and shows the hurricane as a green/yellow/orange blob in the Atlantic. You can learn more about the IMERG satellite here: [[https://gpm.nasa.gov/data/imerg]{.underline}](https://gpm.nasa.gov/data/imerg)
+
+1.  [At Step 1, the image is showing precipitation. In the reddest / highest values in the hurricane, roughly what is the precipitation rate? To determine this, hover your cursor over the darker areas in the hurricane, and notice the values changing in the legend to the left. Be sure to include appropriate units.]{.mark}
+
+![](images/nasa_worldview/media/image3.png)
+
+![](images/nasa_worldview/media/image4.png)
+
+NOTE: if you have issues with colorblindness or telling apart green and red, you can change the color palette in the image. About 5% of people have difficulty with this.
+
+-   Find the measure tool in the bottom left.
+
+![](images/nasa_worldview/media/image2.png)
+
+2.  [Measure the distance at the widest part of the precipitation caused by the hurricane. How far across is it? Be sure to include appropriate units.]{.mark}
+
+3.  [Roughly, what is the furthest distance across North Carolina? Be sure to include units.]{.mark}
+
+4.  [In the Measurement tool, go to measure area. Make a rough outline of the precipitation circle of the hurricane on September 12th. What\'s your rough estimate for the area? Be sure to include units.]{.mark}
+
+5.  [In the same units at question 4, look up or measure the area of North Carolina. What\'s the value?]{.mark}
+
+-   Remove any measurements in your Worldview by clicking on the measurement tool and remove measurements.
+
+-   Go to Step 2.
+
+6.  [On September 2nd, roughly how far is the hurricane from the coast of North Carolina? You may need to zoom out a bit. Be sure to include units.]{.mark}
+
+-   Go to Step 3, watch the animation, and then go to Step 4.
+
+7.  [Between what two days does the hurricane make landfall?]{.mark}
+
+8.  [Examine the Legend on the left. If the precipitation data came from the IMERG satellite, which satellite generated the images of the hurricane? Feel free to go back to Step 1 if it helps to find it.]{.mark}
+
+-   Go to Step 5, watch the animation, and then go to Step 6.
+
+9.  [Using the legend, what is the temperature of the coldest patch of surface ocean water left by the hurricane? How much colder is it than the surrounding water?]{.mark}
+
+![](images/nasa_worldview/media/image6.png)
+
+10. [Looking at the legend, does the Sea Surface Temperature data come from a single satellite\> Click on the (i)nfo button for Sea Surface Temperature to learn more about how it\'s collected.]{.mark}
+
+-   You can finish the tutorial, but leave the Sea Surface Temperature data up.
+
+-   If you step day by day forward, you can still see some sea surface temperature \"remnants\" of the hurricane. To help you see this, turn off all of the layers except the Coastlines and the Sea Surface Temperature.
+
+11. [About when does the sea surface impact of the hurricane finally go back to \"normal? That is, on what day does the cold water dumped by the hurricane cease to be distinguishable?]{.mark}
+
+-   Still looking at Sea Surface Temperature, step forward to about October 15, 2018. Notice the red (warm) line of water moving away from North Carolina, and the blue (cold) water meeting it at Cape Hatteras.
+
+![](images/nasa_worldview/media/image5.png)
+
+That red line of warm water is the Gulf Stream - the moderating effect of warm water that moves from the Gulf over the Atlantic Ocean towards Europe. (That\'s not a question, just a really cool observation!)
+
+### Part 2: Working with Other Types of Data
+
+-   Change the date to March 22, 2026.
+
+-   Zoom into Pueblo, Colorado.
+
+-   Turn off all of the layers except Place Labels and Coastlines.
+
+-   Find and turn on the **Fires and Thermal Anomalies (Day and Night) NOAA-21/VIIRS** layer.
+
+-   Click on the grouping of fires west of Pueblo.
+
+![](images/nasa_worldview/media/image1.png)
+
+12. [Roughly at what time were the fires detected?]{.mark}
+
+-   Turn on the **Fraction of Photosynthetically Active Radiation (L4, 4-Day) Terra and Aqua / MODIS** layer. This layer tells us what percentage of an area is actively photosynthesizing, that is, growing plants.
+
+13. [There\'s a lot of yellow in this area, but notice that the areas with fires are greener. Roughly what percentage of the area is photosynthesizing? Note that you can hover your mouse over an area, and it will report the value on the slider. The values go from 0 (0%) to 1 (100%).]{.mark}
+
+-   Turn on the **Land Surface Temperature (Day) Aqua / MODIS** satellite layer, and look at the information of what it shows.
+
+14. [What is the range of values, in Kelvin, of temperature around the fires west of Pueblo?]{.mark}
+
+-   Turn on the Snow Cover (Normalized Difference Snow Index) Aqua / MODIS.
+
+-   Change the date to January 1, 2022.
+
+-   Zoom into Colorado.
+
+15. [Is Denver covered in snow that day? Compare it to the day before, December 31, 2021. Is there more snow on Jan 1?]{.mark}
+
+### Part 3: Challenge Questions
+
+There\'s so much amazing data here, and we\'ve only scratched the surface.
+
+-   Add the Sea Ice Extent (L3, Daily) Aqua / MODIS layer.
+
+-   Start on January 1, 2024, and keep going from day to day looking at the sea ice in the Arctic region.
+
+16. [What is the first day of 2024 where no sea ice is measured in the Arctic Ocean?]{.mark}
+
+17. [Keep going a few more days - does the sea ice return?]{.mark}
+
+18. [What do you think is happening?]{.mark}

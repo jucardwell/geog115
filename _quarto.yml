@@ -1,0 +1,41 @@
+project:
+  type: website
+  output-dir: _site
+  # Rebuilds the schedule, podcast list, assignment list and "This Week"
+  # data from course/*.csv before every render.
+  pre-render: python3 scripts/build_course.py
+  render:
+    - "*.qmd"
+  resources:
+    - assets/
+    - images/
+    - slides/*.pdf
+
+website:
+  title: "GEOG 115: Geospatial Technologies, Maps, and Society"
+  site-url: https://jucardwell.github.io/geog115/
+  page-navigation: false
+  search: false
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles/mapsheet.scss
+    toc: true
+    toc-location: left
+    toc-title: "On this page"
+    toc-depth: 2
+    grid:
+      sidebar-width: 260px
+      body-width: 820px
+      margin-width: 120px
+      gutter-width: 2rem
+    number-sections: false
+    lang: en
+    include-in-header:
+      - text: |
+          <link rel="preconnect" href="https://fonts.googleapis.com">
+          <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    include-before-body: assets/header.html
+    include-after-body: assets/footer.html

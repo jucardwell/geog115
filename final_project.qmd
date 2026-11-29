@@ -1,0 +1,160 @@
+---
+title: "Final Project"
+---
+
+## Important Dates
+
+There are seven final project days. Attendance is required on all of them, and you will lose 2 points for each day you miss unless you have a university-excused absence or have explicitly discussed with the instructor beforehand.
+
+-   4/7: Planning day, proposal due at the end of class
+
+-   4/14: Data collection
+
+-   4/16: Work day
+
+-   4/19: Work day
+
+-   4/21: Work day, draft shared for feedback
+
+-   4/23 and 4/26: Final products due 4/23, lightning presentations 4/23 and 4/26
+
+## Prompt
+
+For the final project, you will work in small groups (maximum of 3 people) to make a counter-map of UNC\'s campus. Counter-maps are made by people who have a stake in a place, and they push back against the people and institutions who usually control how that place is represented. Your group will make an argument about some aspect of campus that you care about in a direct response to how that thing is represented (or absent) from institutional conversations.
+
+There are two options for the final product:
+
+-   **Story Map**: An ArcGIS StoryMap that uses at least one analysis tool from ArcGIS Online to support your argument. A StoryMap is a web-based storytelling tool that combines interactive maps with text, images, video, and other media.
+
+-   **Countercartographic Product**: A spatial product that is not a scientific map. Your product should rethink what a map can be instead of following the conventions of standard cartography (for example, the bird\'s-eye view, measured geography, symbology). It can be hand-drawn or made on a computer, and could be a zine, a cartographic product that is not a map, a short performance, or something else. The form you choose should be meaningful in making your argument
+
+On the last day of class, each group will give a brief lightning presentation explaining their final product.
+
+## Project Requirements
+
+### Proposal
+
+Each group must submit a short proposal (2-3 paragraphs) by the end of class on 4/7. Your proposal should include the following:
+
+-   Topic: What aspect of campus does your group care about, and why does it matter to you?
+
+-   Option: Which option are you choosing?
+
+-   Data Collection Plan: What data will you collect, and how will you collect it?
+
+-   If you are doing Option 1: Which ArcGIS Online analysis tool do you plan to use, what question will it answer, and how will that answer support your argument? What additional information might you include in your StoryMap? (See [[Getting started with ArcGIS StoryMaps]{.underline}](https://storymaps.arcgis.com/stories/cea22a609a1d4cccb8d54c650b595bc4) for what a StoryMap can include.)
+
+-   If you are doing Option 2: What form will your product take (for example, a zine, a sound piece, a walk, an object, or a performance)? What can this form show about these places that a conventional map cannot? How will you use the data you collect in it?
+
+**Please do not use AI to generate your project idea. Last semester many of the groups ended up very similar projects. Part of your project grade will be based on creativity.**
+
+### Data Collection
+
+Your group must collect its own data on campus, and it should be data that is not already available on the [[UNC GIS site]{.underline}](https://gismaps.unc.edu/). Option 1 groups must collect a structured spatial dataset using ArcGIS Field Maps, and might want to supplement those points with pictures, audio, or notes from the places they visit (keep these separate from Field Maps). Option 2 groups can use Field Maps or another method of data collection. Either way, you must physically go out and collect your data (do not use Field Maps to add points remotely). You can supplement your collected data with other datasets. Other methods of data collection could include:
+
+-   Walks with notes, photos, or audio recordings
+
+-   Sketch maps drawn by other students
+
+-   Short conversations or interviews
+
+-   Collecting physical materials throughout campus (flyers, etc.)
+
+-   Asking people to mark places directly on a printed campus map
+
+-   Asking other students to photograph places that matter to them, along with their explanations
+
+-   Recording signs, plaques, and building names (what campus commemorates, warns about, or prohibits)
+
+-   Sensory readings such as noise levels, light, temperature, or smells
+
+-   Rubbings or textures of surfaces, markers, or inscriptions
+
+Whatever method you use, keep a record of what you collected, where, when, and how. You will need to explain your method in your presentation.
+
+### ArcGIS Field Maps Instructions
+
+If your group is collecting points with attributes (required for Option 1), follow these steps:
+
+One group member should create the Field Map by following [[this video]{.underline}](https://drive.google.com/file/d/1vugzFisrccH_-Kzisvfm8-YW9DKQ3JiE/view?usp=sharing), adapting the features and attributes to fit your project. You are not required to use radio buttons; choose any field type that suits your data.
+
+All group members must download the ArcGIS Field Maps app on their phones. When signing in, select \"Sign in with ArcGIS Online,\" enter your organization\'s URL as \"unc,\" and log in using your ONYEN and password. After signing in, scan the QR code generated for your Field Map to gain access. This will allow all group members to contribute data. Ensure that sharing settings are properly configured so everyone in the group can add data.
+
+To download your collected data, follow [[this video]{.underline}](https://drive.google.com/file/d/1LxtGRMYs6ivd2ZGLMO6RdkCG7W01MQTk/view?usp=sharing)
+
+### Final Product
+
+Your final product should communicate an argument about campus that is not adequately represented in institutional products. Institutional products are the ways UNC represents itself, such as the official campus map, the admissions website, campus tour routes, building names and signage, and university news and social media.
+
+Story Map: Your StoryMap must include at least one map made from the data you collected and at least one analysis tool from ArcGIS Online (for example, Travel Area, Find Hot Spots, Summarize Within, or Find Nearest). The analysis should answer a question that your argument depends on.
+
+Your StoryMap must include:
+
+-   A cover with a title, a subtitle, and a byline listing every group member
+
+-   Text throughout that walks your audience through your argument, using headings to organize it into sections
+
+-   A section explaining how you collected your data
+
+-   At least one web map made from the data you collected (an Express map you draw by hand does not count for this)
+
+-   At least one map showing the result of your analysis tool, with text explaining what the analysis shows and why it matters for your argument
+
+-   At least one immersive block (Sidecar, Map tour, Swipe, or Timeline)
+
+-   At least three images or other media (photos, audio, scanned materials), each with a caption
+
+-   Sharing set to My organization (UNC) so I can view it
+
+Countercartographic Product: Along with your product, submit a short statement (1 page) explaining why you chose this form instead of a conventional map, and how you turned your data into your product.
+
+Your countercartographic product must include:
+
+-   A clear spatial dimension: it should be about specific places on campus and how they relate to each other, even if it does not use measured geography
+
+-   The data you collected, visibly used in the product
+
+-   A form that rethinks what a map can be: your product should not look or work like a conventional map. Choose a form (for example, sound, a walk, an object, a zine, or a performance) that can show something about these places that a standard map cannot, and that form should be central to your argument
+
+-   A title, and whatever your audience needs to read the product (this can be an unconventional legend, key, or guide)
+
+-   Something you can show during your presentation (if your product is a performance, you can perform it live or show a recording)
+
+For ideas, look through [[This Is Not an Atlas]{.underline}](https://notanatlas.org/), a collection of counter-cartographies from around the world.
+
+**It should be clear that at least five hours of effort were put into the final product. If you finish before that time, you should spend the time adding to and refining it.**
+
+Each group should be prepared to share a draft of their final product during class on 4/21 to get feedback.
+
+### Final Presentation
+
+On 4/23 or 4/26, each group will give a lightning presentation (3 minutes or less). You get one slide, and that slide is just your product. Your presentation should answer these questions:
+
+-   What is the problem? How do institutional maps leave it out or get it wrong?
+
+-   Why does it matter to you?
+
+-   What specifically does your countermap show that the institutional maps don't?
+
+The goal of the final presentation is to meaningfully convey your argument, not to walk us through your product. We can see your slide, so don't read it to us or explain how you made it.
+
+### Collaboration
+
+Attendance is required on all seven final project days (see Important Dates). Because this project is collaborative, all group members are expected to participate in data collection, map design, and revision.
+
+This project is meant to be collaborative, not divided up. Your group should make decisions about your argument, data, and design together, and everyone should contribute evenly to the final product.
+
+For Option 1, only one person can edit a StoryMap at a time, so your group will build it on a single computer. This does not mean one person does all the work while everyone else waits. While one person is building, others should be working on pieces that go into it, such as writing text, making maps in ArcGIS Online, or preparing photos and media. Rotate who is at the computer so that everyone builds part of the StoryMap. Option 2 groups should plan their work days the same way, so that no one is left with nothing to do.
+
+### Rubric (50 points total)
+
+One member of each group should submit all material to Canvas.
+
+| Category                        | Points | Criteria                                                                                                                                                                                                                                                                        |
+|---------------------------|--------|-------------------------------------|
+| Proposal                        | 5      | Proposal names the group\'s topic, audience and use, option, and data collection plan (5)                                                                                                                                                                                       |
+| Data Collection                 | 5      | Group collects its own data on campus that fits its argument (2.5) and clearly documents its method (2.5)                                                                                                                                                                       |
+| Final Product                   | 15     | Product clearly communicates an argument to its audience using the collected data (10). Story Map: the analysis tool meaningfully supports the argument (5). Countercartographic Product: the form and statement show what this form can say that a conventional map cannot (5) |
+| Creativity and Effort           | 5      | Project shows an original idea and creative choices in data collection and design and clearly demonstrates 5 hours of effort (5)                                                                                                                                                |
+| Lightning Presentation          | 5      | Presentation is appropriately timed and polished (2.5) and effectively communicates the purpose and findings of the map (2.5)                                                                                                                                                   |
+| Participation and Collaboration | 15     | Attends all seven final project days; -2 for each missed day                                                                                                                                                                                                                    |

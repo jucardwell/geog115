@@ -1,0 +1,117 @@
+---
+title: "NASA Worldview Workshop"
+---
+
+## Overview
+
+Today you and a partner will use NASA Worldview to make animations of things changing over time. There are four scenarios. In each one you pick the place or event, decide which layers to use, and make a GIF. The layers listed under each scenario are starting points, you can also find your own layers.
+
+## Submission 
+
+Plan to complete at least two scenarios. For each scenario, turn in:
+
+-   **A GIF.** Made with the \"Create an animated GIF\" button in Worldview.
+
+-   **A caption.** Two to three sentences succinctly describing what your animation shows.
+
+**One member of each group should submit to Canvas at the end of class. Make sure BOTH names are included in the submission.**
+
+## Worldview Tool Guide
+
+1.  **Add layers.** Click Add Layers, search the layer name, and click it to turn it on. Search returns similar layers from many satellites, so match both the name and the satellite listed under it.
+
+2.  **Find a place.** Click the search icon at the top right and type a place name to zoom to it.
+
+3.  **Set the date.** Use the date box at the bottom left or the arrows next to it. A black or empty map usually means that layer has no data for that date.
+
+4.  **Set the time step.** Click the interval label above the date arrows (it says DAY, MONTH, or YEAR) and pick the step your scenario needs.
+
+5.  **Animate.** Click the video camera icon next to the date arrows. Set a start date and an end date, then press play. The first pass is slow because Worldview is still loading images.
+
+6.  **Frame it.** Zoom and pan to your area before you make the GIF. Use the ruler icon at the bottom right to measure distances.
+
+7.  **Make the GIF.** In the animation box, click the \"Create an animated GIF\" button. If Worldview asks to hide Place Labels, click OK, because labels cannot be included in a GIF. A dashed box appears on the map. Drag its handles until it frames your area, pick a resolution, and click Create GIF. Leave Include Date Stamps checked. If you see a size warning, shrink the box or pick a coarser resolution.
+
+## Scenario 1: Urban Growth in North Carolina
+
+Show a place in North Carolina growing over time. Pick one:
+
+-   The Triangle (Raleigh, Durham, Chapel Hill)
+
+-   Charlotte
+
+-   The Triad (Greensboro, Winston-Salem, High Point)
+
+-   Somewhere else in North Carolina, if you think you can show a clear pattern
+
+**Layers you could use:**
+
+| **Layer (search this name)**                                | **Satellite**          | **Dates available**                  | **What it shows**                                        |
+|-----------------------|---------------|---------------|--------------------|
+| Land Surface Reflectance (L3, 8-Day, True Color)            | Terra / MODIS          | February 2000 to today, every 8 days | Imagery averaged over 8 days (which removes most clouds) |
+| Land Cover Type (L3, IGBP, Yearly)                          | Terra and Aqua / MODIS | 2001 to 2025, one image per year     | What the land is covered by. Red is urban and built-up.  |
+| Gap-Filled BRDF Corrected Nighttime Lights (Day/Night Band) | Suomi NPP / VIIRS      | 2013 to today, daily                 | Light at night.                                          |
+
+**For your caption:** Where did the growth happen: in the center, at the edges, or along a corridor?
+
+## Scenario 2: Wildfire Smoke
+
+Pick one wildfire and track its smoke plume. Choose from these or find your own (any fire after November 2015 works with the layers below):
+
+| **Event**                                                 | **Dates**                             |
+|--------------------------------------|----------------------------------|
+| Canadian wildfires, smoke over eastern North America      | June 1 to 10, 2023                    |
+| Australia\'s Black Summer fires                           | December 28, 2019 to January 15, 2020 |
+| Western US fires (Oregon and California)                  | September 7 to 20, 2020               |
+| Canadian wildfires in Manitoba, Saskatchewan, and Alberta | May 24 to June 7, 2025                |
+
+**Layers you could use:**
+
+| **Layer (search this name)**                      | **Satellite**     | **Dates available**                  | **What it shows**                                        |
+|-----------------------|---------------|---------------|--------------------|
+| Land Surface Reflectance (L3, 8-Day, True Color)  | Terra / MODIS     | February 2000 to today, every 8 days | Imagery averaged over 8 days (which removes most clouds) |
+| Fires and Thermal Anomalies (Day and Night, 375m) | Suomi NPP / VIIRS | 2012 to today, daily                 | Active fires, as red dots.                               |
+| Aerosol Index                                     | Suomi NPP / OMPS  | 2012 to today, daily                 | Smoke, ash, and dust particles in the air.               |
+
+**For your caption:** Which direction did the plume travel, and roughly how far per day? (Use the measure tool.)
+
+## Scenario 3: Shrinking Lakes
+
+Pick one lake and show how it has changed over a period of at least 5 years. Pick one:
+
+-   The Aral Sea (Kazakhstan and Uzbekistan)
+
+-   Great Salt Lake (Utah)
+
+-   Lake Urmia (Iran)
+
+-   Another lake, if you can explain why you think it changed
+
+**Layers you could use:**
+
+| **Layer (search this name)**                     | **Satellite**       | **Pixel size**                       | **Dates available**                                      | **What it shows**                                                     |
+|--------------------|-------------|--------|---------------|-----------------|
+| Land Surface Reflectance (L3, 8-Day, True Color) | Terra / MODIS       | February 2000 to today, every 8 days | Imagery averaged over 8 days (which removes most clouds) | Land Surface Reflectance (L3, 8-Day, True Color)                      |
+| Reflectance (Nadir BRDF-Adjusted)                | Landsat 8 & 9 / OLI | 30 m                                 | March 2013 to today, daily                               | True color at 30 m. Each date only covers where the satellite passed. |
+| Land/Water Mask (L3, Annual)                     | Terra / MODIS       | 250 m                                | 2000 to 2015, once a year                                | Every pixel is either water or not water.                             |
+
+**For your caption:** Was the change steady or sudden? Describe it with a number or a comparison.
+
+## Scenario 4: Floods
+
+Pick one major flood and show it happening. Choose from these or find your own (the Flood layers start in 2021):
+
+| **Event**                                                             | **Dates**                       |
+|--------------------------------------|----------------------------------|
+| Pakistan floods (the Indus River)                                     | August 25 to September 25, 2022 |
+| Kazakhstan and Russia snowmelt floods (Ural, Tobol, and Ishim rivers) | April 5 to May 10, 2024         |
+| Murray-Darling Basin floods, Australia                                | October 30 to December 20, 2022 |
+
+**Layers you could use:**
+
+| **Layer (search this name)**       | **Satellite**          | **Dates available**           | **What it shows**                         |
+|-----------------------|---------------|---------------|--------------------|
+| Flood (3-Day Window)               | Terra and Aqua / MODIS | 2021 to today, daily          | Floodwater detected over the past 3 days. |
+| Corrected Reflectance (True Color) | Suomi NPP / VIIRS      | November 2015 to today, daily | What the Earth looks like from space.     |
+
+**For your caption:** How far did the water spread, and how long did it stay? (Use the measure tool.)

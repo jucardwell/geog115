@@ -1,0 +1,150 @@
+---
+title: "Funding a New Program in North Carolina Counties"
+---
+
+## Overview
+
+The state has money for a new program (pick one scenario below) and **can only fund five counties**. Your group\'s job is to decide which five by designing and analyzing two maps showing two different variables connected to the scenario.
+
+## Scenarios 
+
+#### Scenario 1: Rural Health on Wheels
+
+The state is launching a fleet of mobile clinic vans that bring primary care and dental care to people who can\'t easily get to a doctor.
+
+#### Scenario 2: Fresh Food Fund
+
+The state is offering grants to help open full-service grocery stores in places that need them.
+
+#### Scenario 3: Home Repair and Rent Relief
+
+The state is putting money into housing, either for repairing homes or helping people cover rent.
+
+#### Scenario 4: Rural Commuter Vanpool
+
+The state is funding vanpools and ride vouchers to help people get to work.
+
+## Data
+
+Every variable is already a rate, percent, median, or index, so you can map any of it directly. For most variables a higher number means more need. The ones marked **(lower = more need)** are opposite.
+
+Sources: U.S. Census Bureau American Community Survey 2020-2024 5-year estimates (dollars in 2024 dollars), and County Health Rankings 2023 release. Both accessed through Social Explorer.
+
+| Topic                            | Variables                                                                                                                                                                                                                                                                                                                               |
+|------------------------------------|------------------------------------|
+| Population                       | county name · pop_dens people per sq mile · med_age median age                                                                                                                                                                                                                                                                          |
+| Race and ethnicity (% of people) | pct_wht_nh White, not Hispanic · pct_poc people of color (everyone else) · pct_blk_nh Black, not Hispanic · pct_aian_nh American Indian, not Hispanic · pct_hisp Hispanic or Latino                                                                                                                                                     |
+| Education and income             | pct_no_hs no high school diploma · pct_bach bachelor\'s or higher **(lower = more need)** · pct_unemp unemployed · med_income median household income **(lower = more need)** · gini income inequality (0 to 1) · pct_pov below poverty line · pct_lowinc below twice the poverty line                                                  |
+| Housing                          | pct_renter homes rented · med_rent median rent · med_homeval median home value **(lower = more need)** · pct_rentbur renters paying 30%+ of income · pct_crowd more than 1 person per room · pct_sevhous severe housing problems                                                                                                        |
+| Transportation                   | pct_no_veh households with no vehicle · pct_transit commute by transit · pct_wfh work from home · commute_min average commute (minutes) · pct_longcom drive alone 30+ minutes                                                                                                                                                           |
+| Insurance and care               | pct_unins uninsured · pct_pub_ins public coverage · pcp_rate primary care doctors per 100k **(lower = more need)** · mhp_rate mental health providers per 100k **(lower = more need)** · dent_rate dentists per 100k **(lower = more need)**                                                                                            |
+| Health                           | phys_days physically unhealthy days per month · ment_days mentally unhealthy days per month · pct_fairpoor fair or poor health · pct_lowbw low birthweight births · prem_mort deaths before 75 per 100k · drug_mort drug deaths per 100k · pct_diab diabetes · pct_smoke smokers · pct_obese obesity · pct_inactive physically inactive |
+| Environment and food             | pct_lim_food low income and far from a grocery store · pct_exer access to exercise places **(lower = more need)** · food_env food environment, 0 to 10 **(lower = more need)** · pm25 fine particulate air pollution · water_viol drinking water violation (Yes/No) · pct_freelun kids eligible for free lunch                          |
+
+## Making your maps in QGIS
+
+You will make two thematic maps using graduated symbology. In these maps each county is shaded by its value, light for low and dark for high.
+
+### 1. Open the data
+
+1.  Open QGIS and start a new project.
+
+2.  Double click **nc_counties_geog115.gpkg** to bring into your QGIS window. All 100 counties appear in a single color.
+
+### 2. Look at the numbers
+
+1.  Right-click the layer in the **Layers** panel and choose **Open Attribute Table**.
+
+2.  Click any column header to sort by that variable. Click it again to flip the order.
+
+### 3. Make a graduated map
+
+1.  Double-click the layer to open **Properties**, then click **Symbology** on the left.
+
+2.  In the dropdown at the top, change **Single Symbol** to **Graduated**.
+
+3.  Next to **Value**, pick your variable.
+
+4.  Pick a **Color ramp**. Use one that goes from light to dark in a single color family.
+
+5.  Set **Mode** to **Natural Breaks (Jenks)** and **Classes** to 5.
+
+6.  Click **Classify**, then **OK**.
+
+Hint:
+
+-   **Make dark mean need.** For some variables a low number means more need (marked in the variable list). If you want darker to mean more need on those maps, click the small arrow next to **Color ramp** and choose **Invert Color Ramp**.
+
+### 4. Get exact values with Identify Features
+
+1.  Click the **Identify Features** button on the toolbar (a white \"i\" on a blue circle with a cursor), or press Ctrl+Shift+I (Cmd+Shift+I on a Mac).
+
+2.  Click any county. The **Identify Results** panel lists every value for that county.
+
+Use this to check the counties you are considering and to pull exact numbers for your paragraph.
+
+### 5. Label your five counties
+
+Every map needs labels on your five priority counties so a reader can see exactly which ones you picked.
+
+1.  In **Layer Properties**, click **Labels** and change **No Labels** to **Single Labels**.
+
+2.  Click the **ε** button next to **Value** and enter this, swapping in your five county names:
+
+if(\"county\" IN (\'Wake\', \'Durham\', \'Orange\', \'Chatham\', \'Johnston\'), \"county\", \'\')
+
+3.  Click **Buffer** and check **Draw text buffer** so labels stay readable on dark counties.
+
+To show each county\'s value under its name, use this instead, swapping in your variable:
+
+if(\"county\" IN (\'Wake\', \'Durham\', \'Orange\', \'Chatham\', \'Johnston\'), \"county\" \|\| \'\\n\' \|\| \"med_age\", \'\')
+
+### 6. Lay out and export your first map
+
+Finish your first map completely before you start the second one. The legend uses the layer name, so rename your layer first.
+
+1.  Right-click your layer, choose **Rename Layer**, and give it a plain-English name with units, like **Median age (years)**.
+
+2.  Go to **Project \> New Print Layout** and give it a name.
+
+3.  Use **Add Item \> Add Map** and drag a box across the page.
+
+4.  Use **Add Item \> Add Label** for your title and **Add Item \> Add Legend** for the legend.
+
+5.  Go to **Layout \> Export as Image** and save a PNG.
+
+Each map needs:
+
+-   A title that says what the map shows
+
+-   A legend with readable labels, not field names
+
+-   Labels on your five counties
+
+### 7. Make and export your second map
+
+1.  Go back to the main QGIS window and open **Layer Properties \> Symbology** for the same layer.
+
+2.  Change **Value** to your second variable, click **Classify**, then **OK**. Check whether you need to invert the color ramp for this variable.
+
+3.  Rename the layer for your second variable.
+
+4.  Go back to your print layout (**Project \> Layouts**). The map and legend update on their own. Change the title to match.
+
+5.  Export a second PNG with a different file name.
+
+## Justification and submission
+
+Write one paragraph that makes the case for your five counties. It should:
+
+-   Name your scenario and your five counties
+
+-   Explain why your two variables measure the need this program is meant to fix
+
+-   Explain how you decided on your counties
+
+Submit one per group on Canvas:
+
+-   Your two map PNGs
+
+-   Your justification paragraph

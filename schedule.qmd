@@ -1,0 +1,9 @@
+---
+title: "Schedule"
+toc: false
+page-layout: full
+---
+
+Class meets Monday, Wednesday and Friday. Listen to the Card-ography episodes before the class they are listed for. Days with hatching have no class.
+
+{{< include _generated/schedule.md >}}

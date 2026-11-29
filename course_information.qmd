@@ -1,0 +1,127 @@
+---
+title: "Course Information"
+---
+
+::: facts
+Class meetings
+: {{< var meetings >}}, [{{< var room >}}]{.tba}
+
+Instructor
+: {{< var instructor >}}
+
+Office hours
+: [{{< var office_hours >}}]{.tba}, {{< var office >}}
+
+Course material
+: The schedule, podcast, assignments and final project are on this website. Turn in work on Canvas.
+:::
+
+## Course Description
+
+This course introduces students to maps and geospatial technologies as both everyday technical tools and powerful ways of shaping knowledge. The course examines how geographic information has been collected, represented, and used throughout history to shape what people see, understand, and value about the world. Students will develop an understanding of fundamentals of spatial data, explore methods of data collection such as GPS and remote sensing, apply principles of cartographic design and map interpretation, and analyze how mapping has been used to produce, reinforce, and contest power throughout history.
+
+## Course Goals
+
+::: expect
+::: {}
+### Space and power
+Analyze how maps have been used throughout history to produce, reinforce, and contest power through history.
+:::
+::: {}
+### Geographic data
+Identify major sources of modern spatial data, describe how that data is collected and structured, and evaluate its accuracy, bias, and ethical considerations.
+:::
+::: {}
+### Geospatial tools
+Use a range of mapping and geospatial platforms (ArcGIS Online, QGIS, NASA Worldview, Social Explorer) to explore how spatial data is collected, visualized, and analyzed.
+:::
+::: {}
+### Cartographic storytelling
+Integrate spatial analysis, self-collected data, and cartographic design principles into a cohesive cartographic story that communicates a clear spatial argument.
+:::
+:::
+
+## Student Learning Outcomes
+
+- Explain how core concepts of spatial cognition and cultural spatial logic gave rise to diverse mapping traditions across history.
+- Describe how cartography shifted from diverse pre-modern traditions to the standardized, scientific cartography of the modern era, and evaluate how maps function as instruments of power, including how they are reinforced or contested through countermapping.
+- Identify major sources of modern spatial data and describe how that data is collected and structured.
+- Evaluate the authority, accuracy, bias, and ethical considerations of a given geographic dataset.
+- Use spatial data platforms (ArcGIS Online, QGIS, NASA Worldview, Social Explorer) to collect, query, and perform basic spatial analysis on geographic data.
+- Identify and critique the design choices (symbolization, scale, color, layout) that shape how a map communicates information, and apply basic design principles when creating maps.
+- Integrate spatial analysis, self-collected data, and cartographic design principles into a cohesive cartographic story that communicates a clear spatial argument, and reflect on its process and limitations.
+
+## Course Philosophy
+
+In a rapidly changing educational landscape, our time in class is becoming increasingly valuable. I strongly believe that in-class peer engagement, real-time critical thinking, and real-world application of course concepts is the strongest facilitator of learning at this moment. This class is structured around this belief: in-class assessments that evaluate critical thinking, course application, and peer-engagement are heavily up-weighted compared to assessments completed outside of class.
+
+## Course Expectations
+
+For this course to be effective we all need to work together to create an environment where we can learn together. This involves us committing to a set of shared expectations.
+
+::: expect
+::: {}
+### What you should expect from me
+- I will treat you with respect and as a collaborator in the learning process
+- I will communicate clearly about expectations and deadlines
+- I will listen to feedback and adjust when necessary
+- I won't ask you to do anything in this course (assignments, etc.) that I don't believe will serve your learning in a meaningful way
+:::
+::: {}
+### What I expect of you
+- **You will attend class with the appropriate tools.** Each class you should come with a charged computer, paper, and a writing utensil. You will not succeed in this class if you do not attend our class meetings. Do not take this course if you aren't planning to consistently attend class.
+- **You will be engaged and willing to collaborate during class time.** If I notice students who are not actively engaged (surfing the web, airpods in, working on other coursework, sleeping, not collaborating during in-class work, etc.), I will give one warning. If it continues, I will politely ask you to leave class for the rest of that day.
+- **You will complete required readings/materials before class.** This course is designed around active learning as a core pedagogical strategy. Class time will be dedicated to thinking critically and applying core course concepts, which encourages "higher-level" learning. For this to be effective, you are expected to get a "pre-introduction" to course concepts by completing all assigned readings before class.
+- **You will respect the structure and guidelines of this course** (i.e. AI use, late work policy, etc.)
+:::
+:::
+
+## Course AI Policy
+
+Surveys have found that almost all undergraduate students are using AI tools to help complete their courses. Because these tools are becoming ubiquitous in education and the workforce, I believe it is important that students have the opportunity to meaningfully engage with these tools in their courses if they choose to. We will work together as a class to develop an AI policy for this course. The only non-negotiable is that AI will not be used during class time (including on exit tickets, workshops, in-class challenges, etc.). Our collective additions to the guidelines will be added to the syllabus after the first week of class.
+
+This course AI policy was co-created by students and the instructor. The goal of this policy is to protect critical thinking, building a working knowledge base, and genuine creativity.
+
+Intentional AI use is prohibited during class time. This does not include AI-generated Google summaries or other AI output that is not deliberately prompted.
+
+Out of class, students can use AI for non-content-generating purposes. Non-content-generating means that the AI tool is only editing, clarifying, or restructuring what already exists. Non-content-generating uses include:
+
+- Copy-editing for grammar and clarity
+- Formatting/organizing existing text (without generating new text)
+- Asking questions and extending knowledge about course material
+- Checking drafts against assignment guidelines
+
+Students may also use AI tools for limited content-generating tasks. The only acceptable content-generating tasks are:
+
+- Small-scale image generation (slide formatting, decorative visuals, small components of larger visuals)
+- Refining student-generated ideas (cannot be used for initial brainstorming, but can be used to extend original ideas)
+
+All AI use for image generation must be cited where the image appears. All other content-generating AI use must be included in an AI disclosure statement at the end of the assignment that includes what tools were used and for what reason. Students are ultimately solely responsible for any submitted work.
+
+If a submission raises questions about how it was produced, the instructor will reach out directly to the student. That conversation is not a disciplinary action. If unresolved concerns remain afterward, the instructor is required to follow UNC's official process for academic integrity concerns.
+
+## Grading
+
+<table class="grade-table" data-quarto-disable-processing="true"><tbody>
+<tr><td><b>Tickets and In-Class Activities</b><br>Most class periods include an entrance ticket, an exit ticket, or an in-class activity. An entrance ticket shows you came prepared for the day (a brief reflection on the assigned podcast episodes, a quick prompt, or a discussion point to bring to class). Entrance tickets are posted on Canvas the night before class. An exit ticket shows you were present and engaged during class (a reflection on the day's material, a request for feedback on confusing points, or something similar). Exit tickets will be hand-written and turned in at the end of class. Tickets are worth 1 point each and are graded on meaningful effort, not accuracy.<br><br>In-class activities are day-long workshops or tasks that take up most of the class period. They are completed in groups, are worth 2 points each, and are graded on meaningful effort, not accuracy.<br><br>You can miss up to three entrance tickets, exit tickets, or in-class activities combined without an impact on your grade.</td><td>50%</td></tr>
+<tr><td><b><a href="assignments.html">Assignments</a></b><br>Outside of class, you'll complete six assignments that help prepare you for upcoming in-class activities, ask you to apply course concepts using real data and mapping tools, and give you ways to creatively synthesize course material. Assignments vary in length, format, and point value and are graded according to the rubric supplied with the assignment.</td><td>30%</td></tr>
+<tr><td><b><a href="final_project.html">Final Project</a></b><br>For the final project you will work in a group to design and implement a countermapping project about UNC's campus. The final project will also include a presentation on the last days of class.</td><td>17%</td></tr>
+<tr><td><b>Final Exam</b><br>The Final Exam will be a three hour cumulative assessment of students' mastery of course material. It will be administered during the course final exam period ([date and time per UNC's Spring 2027 final exam schedule]{.tba}). The exam will ask you to directly connect work created over the course of the semester to stated Course Goals and Student Learning Outcomes.</td><td>3%</td></tr>
+</tbody></table>
+
+## Grading Scale
+
+<table class="scale-table" data-quarto-disable-processing="true"><tbody>
+<tr><td>A</td><td>93.5 and above</td><td>C+</td><td>76.5 – 79.4</td></tr>
+<tr><td>A-</td><td>89.5 – 93.4</td><td>C</td><td>72.5 – 76.4</td></tr>
+<tr><td>B+</td><td>86.5 – 89.4</td><td>C-</td><td>69.5 – 72.4</td></tr>
+<tr><td>B</td><td>82.5 – 86.4</td><td>D+</td><td>66.5 – 69.4</td></tr>
+<tr><td>B-</td><td>79.5 – 82.4</td><td>D</td><td>59.5 – 66.4</td></tr>
+<tr><td></td><td></td><td>F</td><td>59.4 and below</td></tr>
+</tbody></table>
+
+## Late Work and Absences
+
+Students who believe they will be unable to complete an assignment by the due date should contact me as soon as possible. Without an approved extension, you can still submit late work at any time, but it will receive a 10% penalty per day late, up to a maximum penalty of 30%.
+
+Students who miss a class period due to a University Excused Absence can make up any missed exit tickets and in-class challenges by attending my office hours within two weeks of the absence. You must have reviewed missed material (slides, readings, etc.) and show up to office hours prepared to complete the exit ticket. If you need to miss class without a University Excused Absence, including for illness, email me before the class period; I'll use my discretion to decide whether you're eligible to make up that day's exit ticket/activity. Keep in mind that you can miss up to three tickets/activities with no impact on your grade.
