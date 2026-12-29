@@ -1,9 +1,10 @@
 ---
 title: "Assignments"
 toc: false
+body-classes: no-side
 ---
 
-Outside of class you'll complete six assignments. They prepare you for upcoming in-class activities, ask you to apply course concepts using real data and mapping tools, and give you ways to creatively synthesize course material. Turn them in on Canvas by 11:59pm on the due date.
+Outside of class you'll complete seven assignments. They prepare you for upcoming in-class activities, ask you to apply course concepts using real data and mapping tools, and give you ways to creatively synthesize course material. Turn them in on Canvas by 11:59pm on the due date.
 
 {{< include _generated/assignments.md >}}
 

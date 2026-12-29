@@ -2,6 +2,19 @@
 title: "Campus Navigation Map"
 ---
 
+::: {.project-policy}
+This is an in-class project, so do not miss this class. If you miss an in-class project, you earn a 0 unless you have a University Excused Absence, or you email me before class with the reason you will be absent and I approve that reason. If your absence is excused or approved, you can make up the project in office hours within two weeks. Your two allowed misses do not cover in-class projects.
+:::
+
+## How to Turn It In
+
+This project is done on your own.
+
+1. Before class ends on the second day, turn in your map on Canvas. It is worth 8 points. The Canvas assignment closes at 9:55am, when class ends.
+2. Before you leave on the second day, hand me your own handwritten answer to the "Your Own Explanation" question in the rubric below, with your name on it. It is worth 2 points.
+
+If you do not hand in a handwritten answer, you get a 0 for the whole project, even if you turned in your map.
+
 ## Overview
 
 In this in-class assignment, you will design a map that helps someone get around UNC\'s campus without a car: on foot, by bike, or by bus. The map should be designed for someone with no familiarity with UNC's campus. You will build the map in QGIS using OpenStreetMap data that has already been extracted for campus, design a print layout, and export it as a PNG image.
@@ -122,3 +135,5 @@ You **should not** use all of these layers, it is up to you to decide which ones
 19. Go to **Layout \> Export as Image**, choose **PNG** as the file type, and save it into your assignment folder.
 
 20. Submit the PNG on Canvas.
+
+{{< include _generated/rubric_campus_navigation_map.md >}}

@@ -1,0 +1,17 @@
+# Pages that are not approved yet, one page slug per line (the file name
+# without .html). They get a "Draft" tag in the menu and a banner on the page.
+# Take a page off this list once it is approved. Every page must be off the
+# list before the site goes public.
+deconstructing_the_map
+idrisi_hereford
+windheads
+concept_mapping_episodes_13_17
+map_wars
+propaganda_map
+osm_vs_google
+crowdsourced_bias
+osm_accessibility
+remote_sensing_discussion
+social_explorer
+disorientation_guide
+download_qgis

@@ -1,8 +1,9 @@
 ---
 title: "In-Class Activities"
 toc: false
+body-classes: no-side
 ---
 
-In-class activities are day-long workshops completed in groups. Instructions for the longer activities are below; others are handed out in class.
+In-class activities are done in groups during class. The instructions for each one are below, listed by class day.
 
 {{< include _generated/activities.md >}}

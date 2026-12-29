@@ -38,12 +38,5 @@ Record yourself reading your script in a quiet space, using your phone or comput
 
 On Canvas, submit your script, text document from Part 1+2, and your audio file (or a sharable link).
 
-## Rubric (20 points)
+{{< include _generated/rubric_podcast_episode.md >}}
 
-**Topic & Placement (2 points).** Topic is clearly relevant to the course and thoughtfully connects to an existing theme or proposes a new one (1). Placement explanation clearly justifies where the episode fits in the series arc (1).
-
-**Research (5 points).** Episode draws on at least three credible sources (3). Episode is grounded in a specific case study, example, or piece of evidence (2).
-
-**Script (10 points).** Script has a clear structure with a compelling hook, central question, and takeaway (5). Script connects the topic back to the course\'s central themes of space, power, cognition, or technology (5).
-
-**Audio Recording (3 points).** Recording is clear, audible, and within the 10--12 minute range (1). Delivery is engaging and matches the tone of the class podcast series (2).

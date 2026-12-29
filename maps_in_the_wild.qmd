@@ -24,8 +24,5 @@ Over the course of about a week, identify three maps that you used or encountere
 
 For each map, write approximately 150 words explaining why you used the map and evaluating how effectively it served your intended purpose. Focus on the map\'s design choices, such as the information it includes or omits, the use of symbols, colors, labels, scale, and overall layout. Discuss how these design elements made it easier or harder to use the map for your purpose.
 
-## Rubric (9 points total)
+{{< include _generated/rubric_maps_in_the_wild.md >}}
 
-**Map Selection (3 points).** Student captures three maps of different types.
-
-**Reflection (6 points).** Reflection states the map\'s purpose, points to specific features that make it effective or ineffective, and explains why

@@ -10,7 +10,7 @@ In this assignment you will gain familiarity with NASA Worldview, which is a bro
 
 ### Assignment Setup
 
-In a word document answer the questions in the sections below. Questions are [highlighted in yellow.]{.mark} There are 18 total questions and each is worth .5 points.
+In a word document answer the questions in the sections below. Questions are [highlighted in orange.]{.mark} There are 18 total questions, graded in four groups (see the rubric below).
 
 ### Familiarize yourself with Earthview
 
@@ -28,15 +28,15 @@ In the first image, dated September 12, 2018, the data comes from the IMERG sate
 
 1.  [At Step 1, the image is showing precipitation. In the reddest / highest values in the hurricane, roughly what is the precipitation rate? To determine this, hover your cursor over the darker areas in the hurricane, and notice the values changing in the legend to the left. Be sure to include appropriate units.]{.mark}
 
-![](images/nasa_worldview/media/image3.png)
+![](images/nasa_worldview/media/image3.png){fig-alt="Worldview showing the Hurricane Florence precipitation layer over the Atlantic, with the Precipitation Rate legend on the left. A red mark points to the Rain Rate color bar, which runs from green at 0.1 mm/hr to dark red at 53 mm/hr or more."}
 
-![](images/nasa_worldview/media/image4.png)
+![](images/nasa_worldview/media/image4.png){fig-alt="The Worldview layer settings panel for Precipitation Rate. A red arrow points from the layer's settings button to the Color Palette list, which offers Default, Orange 1, Red 1, Red 2 and Blue 1."}
 
 NOTE: if you have issues with colorblindness or telling apart green and red, you can change the color palette in the image. About 5% of people have difficulty with this.
 
 -   Find the measure tool in the bottom left.
 
-![](images/nasa_worldview/media/image2.png)
+![](images/nasa_worldview/media/image2.png){fig-alt="Worldview's Hurricane Florence story at Step 1 of 7, showing a large green, yellow and orange precipitation area in the Atlantic. At the lower right are the scale bar and the ruler button, opened to show Measure distance and Measure area."}
 
 2.  [Measure the distance at the widest part of the precipitation caused by the hurricane. How far across is it? Be sure to include appropriate units.]{.mark}
 
@@ -62,7 +62,7 @@ NOTE: if you have issues with colorblindness or telling apart green and red, you
 
 9.  [Using the legend, what is the temperature of the coldest patch of surface ocean water left by the hurricane? How much colder is it than the surrounding water?]{.mark}
 
-![](images/nasa_worldview/media/image6.png)
+![](images/nasa_worldview/media/image6.png){fig-alt="Worldview showing North Carolina and the southeast coast with the Sea Surface Temperature layer turned on. Warm water is orange and red, with cooler blue and green water near the North Carolina coast, and white cloud cover over the land."}
 
 10. [Looking at the legend, does the Sea Surface Temperature data come from a single satellite\> Click on the (i)nfo button for Sea Surface Temperature to learn more about how it\'s collected.]{.mark}
 
@@ -74,7 +74,7 @@ NOTE: if you have issues with colorblindness or telling apart green and red, you
 
 -   Still looking at Sea Surface Temperature, step forward to about October 15, 2018. Notice the red (warm) line of water moving away from North Carolina, and the blue (cold) water meeting it at Cape Hatteras.
 
-![](images/nasa_worldview/media/image5.png)
+![](images/nasa_worldview/media/image5.png){fig-alt="Sea Surface Temperature off the eastern United States in mid October. A band of warm orange water runs north along the coast and turns east away from North Carolina, meeting cold blue water near Cape Hatteras."}
 
 That red line of warm water is the Gulf Stream - the moderating effect of warm water that moves from the Gulf over the Atlantic Ocean towards Europe. (That\'s not a question, just a really cool observation!)
 
@@ -90,7 +90,7 @@ That red line of warm water is the Gulf Stream - the moderating effect of warm w
 
 -   Click on the grouping of fires west of Pueblo.
 
-![](images/nasa_worldview/media/image1.png)
+![](images/nasa_worldview/media/image1.png){fig-alt="Worldview zoomed in on Pueblo, Colorado, on a dark map with roads and place labels. The Fires and Thermal Anomalies layer shows a cluster of red fire points northwest of Pueblo, near Penrose."}
 
 12. [Roughly at what time were the fires detected?]{.mark}
 
@@ -123,3 +123,5 @@ There\'s so much amazing data here, and we\'ve only scratched the surface.
 17. [Keep going a few more days - does the sea ice return?]{.mark}
 
 18. [What do you think is happening?]{.mark}
+
+{{< include _generated/rubric_nasa_worldview.md >}}

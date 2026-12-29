@@ -1,0 +1,24 @@
+---
+title: "Download QGIS"
+---
+
+## Overview
+
+We will use QGIS, a free and open-source mapping program, for the two QGIS maps later in the semester. Install it on your own computer before class so that we can spend our class time making maps instead of waiting on downloads.
+
+## Instructions
+
+1.  Go to the [QGIS download page](https://qgis.org/download/) and download the **Long Term Release (LTR)** for your computer (Windows or macOS). The LTR is the most stable version, and it is the one we will use in class.
+
+2.  Install QGIS. On a Mac, if you see a message that QGIS "can't be opened because it is from an unidentified developer", open **System Settings \> Privacy & Security** and click **Open Anyway**.
+
+3.  Open QGIS. Then open **Help \> About** (on a Mac, **QGIS \> About QGIS**) so that the version number is showing.
+
+4.  Take a screenshot of QGIS open on your computer with the About window showing the version number.
+
+Submit your screenshot to the Canvas assignment before class.
+
+If you have trouble installing QGIS (for example, if your computer is a Chromebook or does not have enough space), email me or come to office hours before the due date so that we can figure out another option.
+
+{{< include _generated/rubric_download_qgis.md >}}
+

@@ -146,15 +146,5 @@ This project is meant to be collaborative, not divided up. Your group should mak
 
 For Option 1, only one person can edit a StoryMap at a time, so your group will build it on a single computer. This does not mean one person does all the work while everyone else waits. While one person is building, others should be working on pieces that go into it, such as writing text, making maps in ArcGIS Online, or preparing photos and media. Rotate who is at the computer so that everyone builds part of the StoryMap. Option 2 groups should plan their work days the same way, so that no one is left with nothing to do.
 
-### Rubric (50 points total)
+{{< include _generated/rubric_final_project.md >}}
 
-One member of each group should submit all material to Canvas.
-
-| Category                        | Points | Criteria                                                                                                                                                                                                                                                                        |
-|---------------------------|--------|-------------------------------------|
-| Proposal                        | 5      | Proposal names the group\'s topic, audience and use, option, and data collection plan (5)                                                                                                                                                                                       |
-| Data Collection                 | 5      | Group collects its own data on campus that fits its argument (2.5) and clearly documents its method (2.5)                                                                                                                                                                       |
-| Final Product                   | 15     | Product clearly communicates an argument to its audience using the collected data (10). Story Map: the analysis tool meaningfully supports the argument (5). Countercartographic Product: the form and statement show what this form can say that a conventional map cannot (5) |
-| Creativity and Effort           | 5      | Project shows an original idea and creative choices in data collection and design and clearly demonstrates 5 hours of effort (5)                                                                                                                                                |
-| Lightning Presentation          | 5      | Presentation is appropriately timed and polished (2.5) and effectively communicates the purpose and findings of the map (2.5)                                                                                                                                                   |
-| Participation and Collaboration | 15     | Attends all seven final project days; -2 for each missed day                                                                                                                                                                                                                    |

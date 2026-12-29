@@ -1,8 +1,19 @@
 ---
 title: "Card-ography"
 toc: false
+body-classes: no-side
 ---
 
-Card-ography is the course podcast on maps, space and power. Listen to each episode before the class listed next to it. The full series, including bonus episodes made by past GEOG 115 students, is at [jucardwell.github.io/cardography](https://jucardwell.github.io/cardography/).
+::: {.pod-cover}
+```{=html}
+<img src="images/card-ography.png" alt="Card-ography podcast cover">
+```
+
+::: {}
+Card-ography is the course podcast on maps, space and power. Listen to the episodes in each group before the class it is listed under.
+
+Some episodes were made by GEOG 115 students in Fall 2026. They are part of the required listening, and you will make one of your own in the [Record Your Own Episode](podcast_episode.html) assignment.
+:::
+:::
 
 {{< include _generated/podcast.md >}}

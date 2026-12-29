@@ -16,8 +16,5 @@ Create a hand-drawn map of Chapel Hill that closely mimics the style of a specif
 
 In a written reflection (approximately 300 words), explain your choice of historical mapping style for Chapel Hill and the main design decisions you made while creating the map. Discuss what those decisions reveal about how this historical tradition understood space, and how this way of mapping Chapel Hill differs from contemporary scientific mapping.
 
-## Rubric (12 points total)
+{{< include _generated/rubric_map_of_chapel_hill.md >}}
 
-**Map (7 points).** Map closely mimics the visual conventions of a historical mapping tradition studied in class (4). Map shows clear effort and intentional design (3).
-
-**Reflection (5 points).** Reflection clearly explains the chosen historical mapping style and key design decisions (3). Reflection contrasts the map with contemporary scientific cartography (2).

@@ -1,0 +1,36 @@
+---
+title: "The London Tube Map"
+---
+
+## Activity: The London Tube Map
+
+1. Research the context. When did the Tube map change, who redesigned it, and why?
+2. Compare the two versions. Look at the geometrically accurate map and the diagram below side by side.
+3. What is the goal of this diagram, and which relationships does it show to meet that goal?
+
+::: {layout-ncol=2}
+![Geometrically accurate (1908)](images/activities/tube_1908.jpg){fig-alt="1908 London Underground railways map, geometrically accurate, with tangled colored lines drawn over a street map of London."}
+
+![Official Tube diagram (1933)](images/activities/tube_1933_beck.jpg){fig-alt="Harry Beck's 1933 London Underground diagram, with the lines straightened into horizontal, vertical and diagonal segments and the stations evenly spaced."}
+:::
+
+The London Tube Map is an example of an alternative spatial logic (it looks different and works differently than most of the maps we see day to day). What does that tell you about spatial logic? Is there a "right" way to represent space?
+
+## Exit Ticket: Map UNC, Differently
+
+This exit ticket is worth 1 point. Draw a map of UNC that is not geometrically accurate (its distances, directions and shapes do not have to match what you would measure on the ground). Everyone maps the same five places: the Old Well, the Pit, Davis Library, Kenan Memorial Stadium, and Franklin Street. Keep the places the same and change only how you represent them. Manipulate size, distance, direction, or orientation to show how the space feels to you, or to make a different argument about campus as a space.
+
+- **Size:** draw what matters bigger, and shrink or remove what doesn't.
+- **Distance:** compress or stretch how far things feel from each other.
+- **Direction:** things don't have to point the way they do on the campus map.
+- **Orientation:** change what is centered, what is "up", or where the map starts.
+
+Here are two examples.
+
+::: {layout-ncol=2}
+![Distance based on perceived effort](images/activities/unc_example_distance.jpg){fig-alt="Example: a hand-drawn route from West Main Street to campus, with each street segment drawn by how much effort it feels like and labeled in sequence."}
+
+![Size based on personal importance](images/activities/unc_example_size.jpg){fig-alt="Example: campus buildings drawn as rectangles sized by personal importance, with Carolina Hall enormous and most other buildings tiny and unlabeled."}
+:::
+
+Include 2–3 sentences with your map: which variable or variables did you manipulate, and what does that force you to include or leave out?

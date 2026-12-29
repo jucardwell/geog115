@@ -154,7 +154,7 @@
     var name = (location.pathname.split('/').pop() || 'index.html');
     var hsh = 0;
     for (var ci = 0; ci < name.length; ci++) hsh = (hsh * 31 + name.charCodeAt(ci)) >>> 0;
-    var col = C.bandColors[hsh % C.bandColors.length];
+    var col = (C.pageInk && C.pageInk[name]) || C.bandColors[hsh % C.bandColors.length];
     var holder = document.createElement('div');
     holder.innerHTML = C.background;
     var svgEl = holder.firstElementChild;
@@ -162,6 +162,75 @@
       svgEl.style.stroke = col;
       tb.classList.add('has-contours');
       tb.insertBefore(svgEl, tb.firstChild);
+    }
+  }
+
+
+  // ---- Semester progress: one segment per week, in the ink of its part ----
+  var pg = document.getElementById('progress');
+  if (pg) {
+    var pd = rows.filter(function (r) { return r.date; });
+    var pStart = parse(pd[0].date), pEnd = parse(pd[pd.length - 1].date);
+    var wk = {}, order = [];
+    pd.forEach(function (r) { if (!wk[r.week]) { wk[r.week] = []; order.push(r.week); } wk[r.week].push(r); });
+    var units = C.units || [];
+    var curWeek = null;
+    order.forEach(function (w) {
+      var mon = addDays(parse(wk[w][0].date), 1 - parse(wk[w][0].date).getDay());
+      if (today >= mon && today <= addDays(mon, 6)) curWeek = w;
+    });
+    var track = pg.querySelector('.pb-track'), partsRow = pg.querySelector('.pb-parts');
+    track.style.gridTemplateColumns = partsRow.style.gridTemplateColumns = 'repeat(' + order.length + ', minmax(0, 1fr))';
+    var spans = [];
+    order.forEach(function (w, i) {
+      var rs = wk[w], cnt = {}, u = rs[0].unit;
+      rs.forEach(function (r) { if (r.kind !== 'off') cnt[r.unit] = (cnt[r.unit] || 0) + 1; });
+      Object.keys(cnt).forEach(function (k) { if (cnt[k] > (cnt[u] || 0)) u = +k; });
+      var ink = units[u] ? units[u].color : '#1A1A1A';
+      var off = rs.every(function (r) { return r.kind === 'off'; });
+      var lastDay = parse(rs[rs.length - 1].date);
+      var state = curWeek === w ? 'now' : (lastDay < today ? 'done' : 'ahead');
+      var seg = el('div', { 'class': 'pb-seg ' + state + (off ? ' off' : ''), title: 'Week ' + w + (off ? ' (no class)' : '') });
+      seg.style.setProperty('--ink', ink);
+      seg.innerHTML = '<span>' + esc(w) + '</span>';
+      track.appendChild(seg);
+      if (!off) {
+        if (spans.length && spans[spans.length - 1].u === u) spans[spans.length - 1].end = i;
+        else spans.push({ u: u, start: i, end: i });
+      }
+    });
+    spans.forEach(function (sp) {
+      var unit = units[sp.u]; if (!unit) return;
+      var lab = el('div', { 'class': 'pb-part' }, '<b>' + esc(unit.part) + '</b> <span>' + esc(unit.name) + '</span>');
+      lab.style.gridColumn = (sp.start + 1) + ' / ' + (sp.end + 2);
+      lab.style.setProperty('--ink', unit.color);
+      partsRow.appendChild(lab);
+    });
+    var cap = pg.querySelector('.pb-cap');
+    if (today < pStart) cap.remove();
+    else if (today > pEnd) cap.innerHTML = '<b>Classes are over.</b> All ' + order.length + ' weeks done.';
+    else {
+      var cr = wk[curWeek] || [], cu = units[(cr.filter(function (r) { return r.kind !== 'off'; })[0] || cr[0] || {}).unit];
+      var isOff = cr.length && cr.every(function (r) { return r.kind === 'off'; });
+      cap.innerHTML = '<b>Week ' + esc(curWeek) + ' of ' + order.length + '</b>' +
+        (isOff ? ' · No class this week' : (cu ? ' · ' + esc(cu.part) + ': ' + esc(cu.name) : ''));
+    }
+  }
+
+  // ---- Draft pages (course/drafts.txt): tag in the menu, banner on the page ----
+  var drafts = C.drafts || [];
+  if (drafts.length) {
+    var slugOf = function (href) { return (href || '').split('#')[0].split('?')[0].split('/').pop().replace(/\.html$/, '') || 'index'; };
+    document.querySelectorAll('.course-nav a, .plain-list a').forEach(function (a) {
+      if (a.closest('.episodes')) return;
+      if (drafts.indexOf(slugOf(a.getAttribute('href'))) >= 0 && !a.querySelector('.draft-tag')) {
+        a.insertAdjacentHTML('beforeend', ' <span class="draft-tag">Draft</span>');
+      }
+    });
+    if (drafts.indexOf(slugOf(location.pathname)) >= 0) {
+      var main = document.querySelector('main') || document.body;
+      main.insertBefore(el('div', { 'class': 'draft-banner', role: 'note' },
+        '<b>Draft.</b> This page is not approved yet and will not go on the public site until it is.'), main.firstChild);
     }
   }
 })();
