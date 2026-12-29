@@ -1,0 +1,23 @@
+---
+title: "Map Wars"
+---
+
+## Reading Maps of Disputed Territory
+
+Each of these official maps shows territory that another country also claims.
+
+::: {layout-ncol=3}
+![Map 1: [Political Map of Sovereign India (2019)](https://commons.wikimedia.org/wiki/File:Political_Map_Of_Sovereign_Republic_of_India.jpg)](images/activities/map_india_2019.jpg){fig-alt="Official political map of India, showing the disputed areas of Kashmir as Indian territory."}
+
+![Map 2: [China Vertical Map (2014)](https://www.chinadaily.com.cn/china/2014-06/24/content_17612879.htm)](images/activities/map_china_2014.jpg){fig-alt="Official vertical political map of the People's Republic of China, including disputed territories in the South China Sea."}
+
+![Map 3: [Official Map of the Bolivarian Republic of Venezuela (2023)](https://www.loc.gov/resource/gmddigstackspublic.2024586047/)](images/activities/map_venezuela_2023.jpg){fig-alt="Official 2023 map of Venezuela that includes the disputed Guayana Esequiba region as Venezuelan territory, made after a referendum."}
+:::
+
+## Map Wars Activity
+
+This exit ticket is worth 2 points and takes about 40 minutes.
+
+1. **Form small groups.** Get into groups of 3.
+2. **Join into groups of 9.** Combine three groups of three so that every group of 9 has all three maps represented.
+3. **Prepare a 3-minute presentation.** Cover the map's background, and then identify its visual signifiers, textual signifiers, and demarcation of spaces.

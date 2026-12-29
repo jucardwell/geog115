@@ -1,10 +1,9 @@
 due,slug,title,group
-AI Entrance Ticket,,AI Entrance Ticket,ticket
 Maps in the Wild,maps_in_the_wild,Maps in the Wild,assignment
 Map of Chapel Hill,map_of_chapel_hill,Designing a Map Through History (Map of Chapel Hill),assignment
 Ebird,ebird,Crowdsourced Contribution (eBird),assignment
 Intro to WorldView,nasa_worldview,Introduction to NASA Worldview,assignment
-Entrance Ticket - Download QGIS,,Entrance Ticket: Download QGIS,ticket
+Download QGIS,download_qgis,Download QGIS,assignment
 Podcast Episode,podcast_episode,Record Your Own Episode,assignment
 Intro to ArcGIS Online,arcgis_online,Getting Started with ArcGIS Online,assignment
 Final Project Proposal,final_project,Final Project Proposal,project

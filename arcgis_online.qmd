@@ -14,7 +14,7 @@ You\'ll need access to ArcGIS Online, which comes with our school account. To ac
 
 -   In a web browser, go to [[https://www.arcgis.com/index.html]{.underline}](https://www.arcgis.com/index.html) ArcGIS Online, and click **Sign In**.
 
--   Under \"Your ArcGIS organization\'s URL, type in \"unc.\", and click Continue. This will let you login with your UNC login and password. Click Remember this URL.![](images/arcgis_online/media/image1.png)
+-   Under \"Your ArcGIS organization\'s URL, type in \"unc.\", and click Continue. This will let you login with your UNC login and password. Click Remember this URL.![](images/arcgis_online/media/image1.png){fig-alt="The ArcGIS sign-in window. Under Your ArcGIS organization's URL, unc is typed in the box before .maps.arcgis.com, Remember this URL is checked, and the Continue button is below it."}
 
 -   On the next screen, click \"UNC Chapel Hill SSO\", and, if necessary, login with your UNC login and username.
 
@@ -46,18 +46,13 @@ You\'ll need access to ArcGIS Online, which comes with our school account. To ac
 
 You can get a short-link for your map on the Content page. Exit the map view, and go to the Content tab under ArcGIS Online, and under Details / Share you can find a link sharing button.
 
-![](images/arcgis_online/media/image2.png)
+![](images/arcgis_online/media/image2.png){fig-alt="The Details section of an ArcGIS Online content page, with three share buttons below the star rating. The third button, the share link icon, is circled in red."}
 
 NOTE: Put your name on your map! **\*\* Include the link to your map in your submission.**
 
 ## Submission Instructions
 
-Submit **ONLY** your three map links
+Submit your three map links, and one sentence for each of the two challenge maps that says what you found.
 
-## Rubric (9 points)
+{{< include _generated/rubric_arcgis_online.md >}}
 
-**Getting Started (3 points).** Map is completed following the tutorial, with all required layers/data included (2). Map is shared with the organization, correctly named, and link is submitted (1).
-
-**Analysis #1 (3 points).** Map correctly completes the steps and analysis outlined in the chosen challenge (2). Map is shared with the organization, correctly named, and link is submitted (1).
-
-**Analysis #2 (3 points).** Map correctly completes the steps and analysis outlined in the chosen challenge (2). Map is shared with the organization, correctly named, and link is submitted (1).

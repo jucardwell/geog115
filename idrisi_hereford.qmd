@@ -1,0 +1,22 @@
+---
+title: "Al-Idrisi and the Hereford Mappa Mundi"
+---
+
+## Background
+
+This exit ticket is worth 1 point and takes about 20 minutes.
+
+In 830 CE, al-Khwarizmi translated and corrected Ptolemy's Geographia in Baghdad. Islamic scholars kept refining that coordinate tradition for centuries through al-Biruni, and then al-Idrisi, who built a full coordinate-based world map, the Tabula Rogeriana, in 1154. At around the same time, English monks were hard at work on the Hereford Mappa Mundi, which epitomized the medieval cartographic tradition in Latin Europe (the former Western Roman Empire). These two strikingly different cartographic traditions can give us insight into the social, political, and religious drivers of cartographic authority. Research al-Idrisi's Tabula Rogeriana and the Hereford Mappa Mundi.
+
+::: {layout-ncol=2}
+![Al-Idrisi, Tabula Rogeriana (1154)](images/activities/tabula_rogeriana.jpg){fig-alt="The Tabula Rogeriana, a world map made by the Arab geographer Muhammad al-Idrisi in 1154. It shows Europe, North Africa and Asia with coastlines, rivers, mountains, cities and regions labeled in Arabic, with north at the bottom, following medieval Islamic cartographic conventions."}
+
+![Hereford Mappa Mundi (c. 1300)](images/activities/hereford_mappa_mundi.jpg){fig-alt="The Hereford Mappa Mundi, a circular medieval world map from about 1300 with Jerusalem at the center and religious scenes and figures drawn around the known world."}
+:::
+
+## Questions
+
+1. Look at the two maps. Identify one specific visual feature of each map and describe what it tells you about the purpose of the map.
+2. Identify at least two concrete differences between the contexts that produced these two traditions (the role of science and scholarly work, religion, funding, etc.).
+3. Was the choice not to use coordinates at Hereford made because they didn't have access to the knowledge, or because they didn't find it useful? Defend your answer with something specific from your research.
+4. The Balkhi school, a group of geographers working in that same Baghdad-centered scholarly world about a century after al-Khwarizmi, also had access to coordinate-based geography but chose not to use it in their own atlases (which were highly schematic). What does this suggest about the relationship between having a technology and adopting it as the default way of representing space?

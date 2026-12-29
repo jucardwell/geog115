@@ -1,0 +1,38 @@
+---
+title: "Externalizing Spatial Logic"
+---
+
+## Historical Maps
+
+It is a common misconception that historical maps are not accurate. There were actually two different things happening when people made the maps we heard about in the episodes. First, the mapmakers prioritized different things about space than we do, and they thought it was good to represent space differently (for example, putting Jerusalem at the center of a T-O map was a choice, and it would have stayed there even if the mapmakers had known everything we know now). Second, they were wrong about some things, the way that people in every period are wrong about some things. It is important to separate those two, because only the first one tells us about how a society understood space.
+
+For each map below, read about what the mapmakers knew and answer the two questions under the map. We will do the T-O map together in class first.
+
+### Qibla Map
+
+![Eight divisions of the world around the Ka'ba, from an eighteenth-century Ottoman treatise (Dār al-Kutub, Cairo, Ṭalʿat majāmīʿ 811, fol. 60r; reproduced in King and Lorch, *The History of Cartography*, vol. 2, book 1, fig. 9.5)](images/activities/qibla_eight_divisions.png){fig-alt="An Ottoman manuscript qibla map: the Ka'ba drawn as a black square at the center, surrounded by eight loops that name regions, inside an outer ring of Arabic text describing the direction to face from each region."}
+
+![English translation of the center of the map above (King and Lorch, fig. 9.5)](images/activities/qibla_eight_divisions_translation.png){fig-alt="Translation of the qibla map: the Ka'ba at the center with its door, water spout and corners labeled, surrounded by eight loops labeled Qibla of Syria, Melitene, Kufa, Basra, Sind, Yemen, Ethiopia and Egypt, each facing a part of the Ka'ba."}
+
+Muslim scholars made qibla maps to teach how the regions of the Islamic world are arranged in relation to the Ka'ba in Mecca, which Muslims face during prayer, and this one comes from an eighteenth-century Ottoman treatise. The eight regions are drawn the same size and the same distance from the Ka'ba, but the mapmakers knew that some places, like Sind, are much farther from Mecca than others, like Yemen, because scholars had latitudes and longitudes for these cities. The map also shows no coastlines, rivers, or borders, even though Muslim geographers made detailed maps with all of these (for example, al-Idrisi's world map from 1154). Medieval astronomers could not measure longitude exactly, because it meant comparing the time in two places without reliable clocks, so their directions over long distances could be a little off, but that doesn't show up on this map.
+
+1. What did the mapmakers think mattered about space?
+2. Why did it matter? What did this way of seeing space let people do, or who did it give power to?
+
+### Da Ming Hunyi Tu
+
+![Da Ming Hunyi Tu, about 1389](images/activities/da_ming_hunyi_tu.jpg){fig-alt="The Da Ming Hunyi Tu, a Ming world map with China drawn large at the center."}
+
+The Da Ming Hunyi Tu was made in the early Ming dynasty, around 1389. China is drawn far larger than everywhere else, but mapmakers in China had drawn maps to scale on a grid since at least 1136, so they knew how to show the size of places to scale. They also had information about Central Asia, India, the Middle East, and Africa from centuries of trade and exchange. However, what they knew about Africa came secondhand, from Arabic and Persian maps and sailors, and nobody from China had traveled to southern Africa. On the full map, Africa sits at the far left (west) edge and has a large lake in the middle that does not match any real lake, so some of the distortion could be from that (Africa is cut off at the left edge of this picture).
+
+1. What did the mapmakers think mattered about space?
+2. Why did it matter? What did this way of seeing space let people do, or who did it give power to?
+
+### Peutinger Map
+
+![Part of the Peutinger Map, showing southern Italy, Sicily, and the coast of North Africa (Konrad Miller's 1887 facsimile, via Wikimedia Commons)](images/activities/peutinger_italy.jpg){fig-alt="A section of the Peutinger Map: long, narrow strips of land separated by thin bands of sea, with red road lines running across them, small building symbols for towns and stations, and distance numbers written along the roads."}
+
+The Peutinger Map is a medieval copy of a Roman map of the empire's roads. The whole map is about twenty-three feet long and only about one foot high, and this picture shows one section of it. Italy, Sicily, and the coast of North Africa are stretched into long, flat strips, but the Romans knew the distances between towns, which are written as numbers along the roads (in Roman miles). The roads are drawn as nearly straight lines, but the Romans surveyed and built these roads, so they knew where they turned.
+
+1. What did the mapmakers think mattered about space?
+2. Why did it matter? What did this way of seeing space let people do, or who did it give power to?

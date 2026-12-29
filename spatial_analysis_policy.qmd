@@ -2,6 +2,18 @@
 title: "Spatial Analysis Policy Proposal"
 ---
 
+::: {.project-policy}
+This is an in-class project, so do not miss this class. If you miss an in-class project, you earn a 0 unless you have a University Excused Absence, or you email me before class with the reason you will be absent and I approve that reason. If your absence is excused or approved, you can make up the project in office hours within two weeks. Your two allowed misses do not cover in-class projects.
+:::
+
+## How to Turn It In
+
+1. At the start of class, sign up for a group in Canvas. Sign up again for each project, and only with people who are in class that day.
+2. Before class ends on the second day, one person turns in your group's work on Canvas. Everyone in the group gets the same score for it, out of 8 points. The Canvas assignment closes at 9:55am, when class ends.
+3. Before you leave on the second day, hand me your own handwritten answer to the "Your Own Explanation" question in the rubric below, with your name and the names of everyone in your group. It is worth 2 points.
+
+If you do not hand in a handwritten answer, you get a 0 for the whole project, even if your name is on your group's work.
+
 ## Overview
 
 In this in-class assignment you will use ArcGIS Online to analyze a question about Chapel Hill and turn your results into a policy proposal for the Town. Work in pairs (**no groups of 3 allowed**) and choose one of the four options below. At the end of class, we will do a gallery walk of everyone\'s proposals.
@@ -43,3 +55,5 @@ In this in-class assignment you will use ArcGIS Online to analyze a question abo
 ## Gallery Walk Slides and Submission
 
 Make 1 to 2 slides with your policy question, a screenshot of your map, your key findings, and your policy proposal. Each group submits the link to your shared map and your slides.
+
+{{< include _generated/rubric_spatial_analysis_policy.md >}}

@@ -9,6 +9,7 @@ project:
   resources:
     - assets/
     - images/
+    - audio/
     - slides/*.pdf
 
 website:
@@ -35,6 +36,7 @@ format:
     lang: en
     include-in-header:
       - text: |
+          <meta name="claude:search" content="Course website for a university geography class on maps, spatial technology and society. Students check this week's work, the day-by-day schedule, assignments, in-class activities and the course podcast with audio players. Styled like an old sea chart with rhumb lines.">
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link href="https://fonts.googleapis.com/css2?family=Carlito:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
     include-before-body: assets/header.html

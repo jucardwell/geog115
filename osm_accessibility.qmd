@@ -1,0 +1,86 @@
+---
+title: "Mapping Campus in OpenStreetMap"
+---
+
+## Your Square and Your Priorities
+
+Map these features in your square, in this order of priority:
+
+1. Accessibility features: ramps, accessible entrances, and accessible restrooms.
+2. Entrances: every building, main doors first, then side and service doors.
+3. Errors: wrong or missing names, and duplicates.
+4. Marked crosswalks.
+5. Bike racks and bike infrastructure.
+
+![Campus map of the area covered by the squares](images/activities/unc_campus_squares.jpg){fig-alt="UNC campus map of the area between East Franklin Street and South Road, with every building labeled, including Hill Hall, Memorial Hall, Davis Library and the F.P. Graham Student Union."}
+
+## Building Sign-Up
+
+There are 25 groups of 2–3 neighboring buildings. Sign up with a partner and cover your group's buildings, plus the paths, crosswalks, entrances, and racks around them.
+
+| Group | Buildings |
+|---|---|
+| 2 | Battle, Vance, Pettigrew |
+| 3 | Hyde, Ackland |
+| 4 | Hanes Art Center, Kenan Music Building, Hill Hall |
+| 5 | Person Hall, Smith |
+| 6 | Abernethy, Swain, New West |
+| 7 | Old West, Old East, Graham Memorial |
+| 8 | Spencer, Morehead Planetarium, Alumni |
+| 9 | Howell, New East, Davie |
+| 10 | Peabody, Phillips, Memorial Hall |
+| 11 | Gerrard, South Building, Campus Y |
+| 12 | Sitterson, Chapman, F.P. Brooks |
+| 13 | Carroll, Curtis Media Center, Hanes Hall |
+| 14 | Naval Armory, Morehead Labs, Kenan Labs |
+| 15 | Murray, Venable, Dey |
+| 16 | Gardner, Wilson Hall, Coker Hall |
+| 17 | PlayMakers Theater, Henry Owl, Steele |
+| 18 | Caldwell, Bynum |
+| 19 | Carolina Hall, Hamilton, Manning |
+| 20 | Murphey, Bingham, Greenlaw |
+| 21 | Davis Library, Lenoir Hall, Wilson Library |
+| 22 | Undergraduate Library, F.P. Graham Student Union |
+| 23 | Student Stores, Print Stop |
+| 24 | Grimes, Ruffin Jr. |
+| 25 | Manly, Mangum |
+
+## OpenStreetMap Guiding Rules
+
+- Never trace or copy from Google, Apple, or any other commercial map. Use the approved aerial imagery only.
+- Snap your geometry. Entrances sit on the building wall.
+- One feature, one object. Check that a feature is not already mapped before you draw it.
+- Repair, do not replace.
+- No private information. Names of residents, security details, and anything you would not post publicly stay off the map.
+- Write a changeset comment when you save. Say what you added and where.
+
+## Tag Reference
+
+The Every Door presets cover most of these as simple yes, no, or limited pickers.
+
+| Feature | Tag | Meaning |
+|---|---|---|
+| Entrances | `entrance=yes` | Generic entrance |
+| | `entrance=main` | Main entrance |
+| | `entrance=service` | Service or back door |
+| | `wheelchair=yes/no/limited` | Accessibility |
+| | `automatic_door=yes` | Automatic door |
+| Accessible restrooms | `amenity=toilets` | Existing feature |
+| | `wheelchair=yes/no/limited` | Accessibility |
+| Ramps | `ramp:wheelchair=yes` | Ramp at an entrance or steps |
+| | `kerb=lowered` | Curb ramp |
+| | `ramp=yes` | Standalone ramp (new point) |
+| Marked crosswalks | `highway=crossing` | On a footpath or road node |
+| | `crossing=marked` | Marked crossing |
+| | `crossing_ref=zebra` | Optional detail |
+| | `kerb=lowered` | Lowered curb at the crossing |
+| Bike racks and infrastructure | `amenity=bicycle_parking` | Racks (`capacity=N` is optional) |
+| | `cycleway=lane` or `cycleway=track` | On an existing road |
+| | `highway=cycleway` | New separate path |
+| Errors and fixes | No new tags | Correct the existing values |
+| | `name=` | Fix wrong or missing names |
+| | Never delete | Retag, merge, or leave a note |
+
+## Exit Ticket
+
+List three things you added to OpenStreetMap today. For each one, give your square number, what the feature was, and where it is. For example: Square 14, accessible entrance, north side of Davis Library.

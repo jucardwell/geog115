@@ -1,0 +1,18 @@
+---
+title: "Bias in Crowdsourced Data"
+---
+
+## Activity: Bias in Crowdsourced Data
+
+Create groups of three. Each group member chooses one of these articles to skim in about 10 minutes. All three are available through the UNC library.
+
+1. A spatio-temporal analysis investigating completeness and inequalities of global urban building data in OpenStreetMap
+2. OpenStreetMap in Israel and Palestine: "Game changer" or reproducer of contested cartographies?
+3. Geodemographic biases in crowdsourced knowledge websites: Do neighbours fill in the blanks?
+
+## Discuss
+
+1. Summarize your article for the group. What is the case study or dataset, and what is the main finding about bias in OSM?
+2. Who is present and who is missing in the data your article describes?
+3. According to your article, why does the gap exist? Does your article suggest the gap is fixable, and if so, how?
+4. If someone used your dataset without knowing about this bias, what wrong conclusion might they draw?

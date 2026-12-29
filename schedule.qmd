@@ -1,9 +1,9 @@
 ---
 title: "Schedule"
 toc: false
-page-layout: full
 ---
 
-Class meets Monday, Wednesday and Friday. Listen to the Card-ography episodes before the class they are listed for. Days with hatching have no class.
-
-{{< include _generated/schedule.md >}}
+```{=html}
+<meta http-equiv="refresh" content="0; url=index.html#full-schedule">
+<p>The schedule is now on the <a href="index.html#full-schedule">course home page</a>.</p>
+```

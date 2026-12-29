@@ -1,0 +1,10 @@
+---
+title: "AI in This Course"
+toc: false
+---
+
+```{=html}
+<meta http-equiv="refresh" content="0; url=course_information.html#course-ai-policy">
+```
+
+The AI policy is now part of [Course Information](course_information.html#course-ai-policy), and my treatise on AI is on the [Facilitated Discussion on AI](ai_discussion.html) page.

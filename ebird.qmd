@@ -24,8 +24,5 @@ In this assignment, you\'ll contribute to [[eBird]{.underline}](https://ebird.or
 
 Submit your screenshot to the Canvas assignment
 
-## Rubric (5 points)
+{{< include _generated/rubric_ebird.md >}}
 
-**Duration (2 points).** Checklist reflects a continuous birding session of at least 30 minutes and Merlin Bird ID was used to support species identification.
-
-**Checklist Completeness (3 points).** Checklist includes accurate location, date/time, and protocol information. Screenshot clearly shows the completed, submitted checklist.

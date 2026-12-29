@@ -1,0 +1,27 @@
+---
+title: "Crowdsourced Data and OpenStreetMap"
+---
+
+## Warm-Up
+
+Crowdsource good study spots on or near campus that aren't libraries, using the [study spot map](https://arcg.is/0HX5bX0).
+
+## Discuss
+
+1. Crowdsourcing is often framed as democratizing data. Does it democratize access, contribution, or both? Can you have one without the other?
+2. Crowdsourced data that ends up in a proprietary service often improves products we use for free. However, the company owns and profits from the data. Does the personal benefit we get back offset that, or are we just being paid in convenience?
+3. How do you think people choose what data to put on a map? Does this differ for crowdsourced maps and other maps?
+
+## Activity: OpenStreetMap vs. Google Maps
+
+Compare these three locations between [Google Maps](https://www.google.com/maps) and [OpenStreetMap](https://www.openstreetmap.org):
+
+- UNC Campus
+- Southpoint Mall
+- Kibera (Nairobi)
+
+Then answer:
+
+1. What is different in what each map chooses to show or emphasize?
+2. Why might those differences exist?
+3. How do those choices reflect power or purpose in mapping?

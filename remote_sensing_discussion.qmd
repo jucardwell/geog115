@@ -1,0 +1,15 @@
+---
+title: "Remote Sensing Discussion"
+---
+
+## Discussion A: Digital Surveillance and Privacy
+
+Surveillance-grade imagery is now a commercial product as well as a state capability. Who benefits from that access, who is exposed by it, and what obligations should come with owning or selling it?
+
+## Discussion B: AI and Satellite Imagery
+
+Read "Google pauses AI satellite images, after fears of deepfakes in the sky" (NPR, July 31, 2026). Remote sensing has always been treated as ground truth. What happens to that trust once imagery can be generated or altered?
+
+## Exit Ticket
+
+We opened with the idea that technology always develops for a reason, and that the reason shapes the form the technology eventually takes. Given everything you learned today, what does the current state of remote sensing technology (commercialized and very high resolution) reveal about today's technological, social, and political context? What do you think that context means for where this technology goes next?

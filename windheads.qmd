@@ -1,0 +1,17 @@
+---
+title: "Windheads on Renaissance Ptolemaic Atlases"
+---
+
+## Background
+
+This exit ticket is worth 1 point and takes about 20 minutes.
+
+By the 1480s, Ptolemy's coordinate system had made it back into print in Latin Europe. When Renaissance mapmakers built new maps using this old system, they used the coordinate-based geography and also added other visual and aesthetic elements that call back to the ancient roots of scientific cartography. One example is windheads, which often appear in the margins of maps made in the Renaissance. Research the tradition of windheads in Renaissance-era maps. You can start with Waldseemüller's 1507 map (the first map with the name "America").
+
+![Waldseemüller 1507 (zoom into the margins for the windheads)](images/activities/waldseemuller_1507.jpg){fig-alt="The Waldseemüller map, a 1507 world map of Europe, Asia, Africa and the newly charted Americas. The Atlantic Ocean separates the familiar continents from a landmass labeled America, one of the earliest uses of the name on a world map. The map has detailed coastlines, place names and decorative illustrations in its margins."}
+
+## Questions
+
+1. Describe where the windheads appear on Renaissance-era maps and what they look like.
+2. Windheads are often purely decorative. What tradition are Renaissance mapmakers borrowing them from, and why would a 16th-century mapmaker want that association on a map?
+3. This unit has argued that scientific cartography presents itself as neutral, with no worldview attached. Based on what you found in Question 2, does adding an element like windheads support or dispute that claim of neutrality?

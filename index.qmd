@@ -1,8 +1,12 @@
 ---
-title: "This Week"
+title: "Schedule"
 toc: false
 page-layout: full
 body-classes: course-page
 ---
 
 {{< include _generated/week.md >}}
+
+## Full schedule {#full-schedule}
+
+{{< include _generated/schedule.md >}}

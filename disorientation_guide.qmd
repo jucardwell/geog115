@@ -1,0 +1,24 @@
+---
+title: "A DisOrientation Guide for Today"
+---
+
+## Warm-Up
+
+What are some examples from this semester of maps reproducing existing power structures?
+
+## The DisOrientation Guide to UNC
+
+In 2006, the Counter-Cartographies Collective (3Cs), a group of students and faculty at UNC, made the first DisOrientation Guide to UNC. It was a guide for new students that mapped the university's labor, debt, and governance: the parts of UNC that official maps and tours leave out. You can find the full guide on the [Counter-Cartographies Collective website](https://www.countercartographies.org/disorientation-dg1-2006/).
+
+![The DisOrientation Guide to UNC (2006)](images/activities/disorientation_guide_2006.jpg){fig-alt="The 2006 DisOrientation Guide to UNC, a poster of maps and text about the university's labor, debt, governance and place in the world."}
+
+## Exit Ticket: A DisOrientation Guide for Today
+
+In your group, come up with a proposal for a new addition to the DisOrientation Guide that reflects UNC today.
+
+1. What would you map?
+2. How would you represent it?
+3. What data would you use, and where would it come from?
+4. Who is it for?
+
+Submit one response per group with everyone's names.
