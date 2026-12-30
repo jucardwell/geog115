@@ -14,4 +14,3 @@ osm_accessibility
 remote_sensing_discussion
 social_explorer
 disorientation_guide
-download_qgis

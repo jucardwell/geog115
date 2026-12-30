@@ -230,7 +230,7 @@
     if (drafts.indexOf(slugOf(location.pathname)) >= 0) {
       var main = document.querySelector('main') || document.body;
       main.insertBefore(el('div', { 'class': 'draft-banner', role: 'note' },
-        '<b>Draft.</b> This page is not approved yet and will not go on the public site until it is.'), main.firstChild);
+        '<b>Draft.</b>'), main.firstChild);
     }
   }
 })();
