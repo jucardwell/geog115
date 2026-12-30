@@ -14,7 +14,7 @@ Inputs:
   course/episodes.csv     Card-ography episodes, in listening order (a host = a student
                           episode); links are "label|url ;; label|url"
   course/drafts.txt       page slugs that are not approved yet, one per line
-  slides/YYYY-MM-DD.pdf   optional; linked from the schedule once the day arrives
+  slides/YYYY-MM-DD.pdf   optional; linked from the schedule
 
 Outputs (all git-ignored):
   _generated/*.md    raw HTML blocks included by the pages
@@ -33,7 +33,7 @@ COURSE = ROOT / "course"
 GEN = ROOT / "_generated"
 
 # Ink colors for the title band, one picked per page.
-BAND_COLORS = ["#9C5B2E", "#2F6EA5", "#C8352B", "#3E7B2E", "#6B4E9B"]
+BAND_COLORS = ["#9C5B2E", "#2F6EA5", "#356A27", "#C8352B", "#6B4E9B", "#1F7A7A", "#B07A1A", "#4A5A6A"]
 
 
 def read_csv(name):
@@ -289,10 +289,17 @@ def main():
         drafts = [l.strip() for l in drafts_file.read_text(encoding="utf-8").splitlines()
                   if l.strip() and not l.startswith("#")]
     # Each activity page takes the ink of the part of the course it belongs to.
+    # Each activity page gets the next ink in the list, in schedule order, so
+    # pages next to each other in the schedule never share a color.
     page_ink = {}
     for r in rows:
-        if r["link"] and units:
-            page_ink.setdefault(r["link"], units[r["unit"]]["color"])
+        if r["link"] and r["link"] not in page_ink:
+            page_ink[r["link"]] = BAND_COLORS[len(page_ink) % len(BAND_COLORS)]
+    # The menu pages each get their own ink, so no two of them match.
+    menu = ["index.html", "podcast.html", "course_information.html", "assignments.html",
+            "activities.html", "final_project.html"]
+    for i, name in enumerate(menu):
+        page_ink[name] = BAND_COLORS[(i * 3 + 1) % len(BAND_COLORS)]
     data = {"rows": rows, "background": svg, "bandColors": BAND_COLORS, "drafts": drafts,
             "units": units, "pageInk": page_ink}
     (ROOT / "assets" / "course.js").write_text(

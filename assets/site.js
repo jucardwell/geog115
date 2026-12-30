@@ -41,14 +41,6 @@
     return null;
   }
 
-  // Slides are linked once their class day has arrived.
-  document.querySelectorAll('a.slides-link[data-date]').forEach(function (a) {
-    if (a.getAttribute('data-date') > todayIso) {
-      var box = a.parentNode;
-      a.remove();
-      if (box && box.classList.contains('row-links') && !box.children.length) box.remove();
-    }
-  });
   document.querySelectorAll('table.schedule tr[data-date="' + todayIso + '"]').forEach(function (tr) { tr.classList.add('today'); });
 
   // Everything a student needs for the week, grouped. Links only.
@@ -148,6 +140,10 @@
     if (sub) { sub.classList.remove('collapse'); tocList.replaceWith(sub); }
   }
 
+  // The This Week band on the Schedule page uses the Schedule page's ink.
+  var wkSvg = document.querySelector('#this-week .contours');
+  if (wkSvg && C.pageInk && C.pageInk['index.html']) wkSvg.style.stroke = C.pageInk['index.html'];
+
   // ---- Rhumb-line band behind every page title, in one of the map inks ----
   var tb = document.querySelector('#title-block-header');
   if (tb && tb.querySelector('h1') && C.background) {
@@ -160,6 +156,9 @@
     var svgEl = holder.firstElementChild;
     if (svgEl) {
       svgEl.style.stroke = col;
+      // Show a different piece of the pattern on each page.
+      var dx = (hsh % 9 - 4) * 110, dy = ((hsh >>> 4) % 5 - 2) * 45;
+      svgEl.setAttribute('viewBox', dx + ' ' + dy + ' 1200 320');
       tb.classList.add('has-contours');
       tb.insertBefore(svgEl, tb.firstChild);
     }
