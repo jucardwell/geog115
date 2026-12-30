@@ -140,6 +140,10 @@
     if (sub) { sub.classList.remove('collapse'); tocList.replaceWith(sub); }
   }
 
+  // The This Week band on the Schedule page uses the Schedule page's ink.
+  var wkSvg = document.querySelector('#this-week .contours');
+  if (wkSvg && C.pageInk && C.pageInk['index.html']) wkSvg.style.stroke = C.pageInk['index.html'];
+
   // ---- Rhumb-line band behind every page title, in one of the map inks ----
   var tb = document.querySelector('#title-block-header');
   if (tb && tb.querySelector('h1') && C.background) {

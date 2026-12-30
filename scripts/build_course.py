@@ -295,6 +295,11 @@ def main():
     for r in rows:
         if r["link"] and r["link"] not in page_ink:
             page_ink[r["link"]] = BAND_COLORS[len(page_ink) % len(BAND_COLORS)]
+    # The menu pages each get their own ink, so no two of them match.
+    menu = ["index.html", "podcast.html", "course_information.html", "assignments.html",
+            "activities.html", "final_project.html"]
+    for i, name in enumerate(menu):
+        page_ink[name] = BAND_COLORS[(i * 3 + 1) % len(BAND_COLORS)]
     data = {"rows": rows, "background": svg, "bandColors": BAND_COLORS, "drafts": drafts,
             "units": units, "pageInk": page_ink}
     (ROOT / "assets" / "course.js").write_text(
