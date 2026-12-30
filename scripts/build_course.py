@@ -14,7 +14,7 @@ Inputs:
   course/episodes.csv     Card-ography episodes, in listening order (a host = a student
                           episode); links are "label|url ;; label|url"
   course/drafts.txt       page slugs that are not approved yet, one per line
-  slides/YYYY-MM-DD.pdf   optional; linked from the schedule once the day arrives
+  slides/YYYY-MM-DD.pdf   optional; linked from the schedule
 
 Outputs (all git-ignored):
   _generated/*.md    raw HTML blocks included by the pages

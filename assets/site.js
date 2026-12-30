@@ -41,14 +41,6 @@
     return null;
   }
 
-  // Slides are linked once their class day has arrived.
-  document.querySelectorAll('a.slides-link[data-date]').forEach(function (a) {
-    if (a.getAttribute('data-date') > todayIso) {
-      var box = a.parentNode;
-      a.remove();
-      if (box && box.classList.contains('row-links') && !box.children.length) box.remove();
-    }
-  });
   document.querySelectorAll('table.schedule tr[data-date="' + todayIso + '"]').forEach(function (tr) { tr.classList.add('today'); });
 
   // Everything a student needs for the week, grouped. Links only.
