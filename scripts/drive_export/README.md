@@ -15,6 +15,8 @@ jucardwell/geog391. Lives only on branch `claude/project-thread-1xod2c`; never m
    `match` (activities: ignore the date in front). If one carries appProperty `source_hash` equal
    to the item's, skip it. Otherwise create_file (contentMimeType Word, base64Content from the
    manifest, addAppProperties source_hash), confirm it exists, then trash the older copy.
+   Search results can include files already in the trash and come in several pages: skip the trashed
+   ones and read every page.
    Never trash anything else: no slides, no PDFs, nothing Julia added. If unsure, leave it.
 4. Exam files are Word files in the project folder GEOG115/tests: final_exam.docx,
    final_exam_answer_key.docx, final_exam_study_guide.docx. This repository is public, so never
