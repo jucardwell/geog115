@@ -20,7 +20,7 @@ local function widths(t)
   for _, r in ipairs(t.head.rows) do row(r) end
   for _, b in ipairs(t.bodies) do for _, r in ipairs(b.body) do row(r) end end
   local sum, long = 0, false
-  local floor = n > 5 and 60 or 22 -- six-column rubrics: keep every heading on one line
+  local floor = n > 5 and 70 or 22 -- six-column rubrics: keep every heading on one line
   for i = 1, n do
     if max[i] > 40 then long = true end
     max[i] = math.min(math.max(max[i], floor), 80); sum = sum + max[i]
