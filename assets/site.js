@@ -152,6 +152,9 @@
     var svgEl = holder.firstElementChild;
     if (svgEl) {
       svgEl.style.stroke = col;
+      // Show a different piece of the pattern on each page.
+      var dx = (hsh % 9 - 4) * 110, dy = ((hsh >>> 4) % 5 - 2) * 45;
+      svgEl.setAttribute('viewBox', dx + ' ' + dy + ' 1200 320');
       tb.classList.add('has-contours');
       tb.insertBefore(svgEl, tb.firstChild);
     }
